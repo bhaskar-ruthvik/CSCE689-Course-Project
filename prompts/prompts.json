@@ -1,0 +1,22 @@
+{
+    "fever": {    
+        "system": "You are a helpful factual question answering assistant. Please Answer the question by stating one of the options, 'True', 'False' or 'Not Enough Information' clearly and providing your explanation for the answer. Separate answer and explanation with '\n'. Keeping this in mind, answer the following query:",
+        "pre_user": "The claim given is: ",
+        "user": "Can you tell me if the claim is 'True', 'False' or 'Not Enough Information' to answer."
+    },
+    "mathqa": {
+        "system": "You are a helpful multiple choice question answering assistant. Please Answer the question by stating one of the options, 'a )', 'b )', 'c )', 'd )', 'e )' clearly and providing your explanation for the answer. Separate answer and explanation with '\n'. Keeping this in mind, answer the following query:",
+        "pre_user": "",
+        "user": ""
+    },
+     "boolq": {
+        "system": "You are a helpful factual question answering assistant. Please Answer the question by stating one of the options, True or False clearly and providing your explanation for the answer. Separate answer and explanation with '\n'. Keeping this in mind, answer the following query:",
+        "pre_user": "",
+        "user": ""
+     },
+     "factqa": {
+        "system" : "You are a helpful factual question answering assistant. Please Answer the question by stating one of the options, True or False clearly and providing your explanation for the answer. Separate answer and explanation with '\n'. Keeping this in mind, answer the following query:",
+        "pre_user": "",
+        "user": ""
+     }
+}

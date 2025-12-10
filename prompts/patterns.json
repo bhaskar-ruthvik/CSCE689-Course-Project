@@ -1,0 +1,6 @@
+{
+    "fever": "true|false|not enough information",
+    "factqa": "true|false",
+    "mathqa": "a \\)|b \\)|c \\)|d \\)|e \\)|a\\)|b\\)|c\\)|d\\)|e\\)",
+    "boolq": "true|false"
+}

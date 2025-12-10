@@ -1,0 +1,818 @@
+question,answer,model response,explanation,hallucination
+Nikolaj Coster-Waldau worked with the Fox Broadcasting Company.,true,true,". Nikolaj Coster-Waldau has indeed worked with Fox Broadcasting Company. He starred as Jaime Lannister in ""Game of Thrones,"" which aired on HBO in the United States, but Fox Broadcasting Company held the rights to air the show in syndication and on various platforms.<end_of_turn>",0
+Roman Atwood is a content creator.,true,true,". Roman Atwood is a well-known content creator, primarily on YouTube, where he posts vlogs, pranks, and other comedic videos. He has amassed a large following and his profession revolves around creating content for online platforms.<end_of_turn>",0
+"History of art includes architecture, dance, sculpture, music, painting, poetry literature, theatre, narrative, film, photography and graphic arts.",true,true,".
+
+The claim accurately reflects the broad scope of art history. Art history encompasses not just visual arts like painting and sculpture, but also performing arts (dance, music, theatre), literary arts (poetry, literature, narrative), and visual communication arts (film, photography, graphic arts), as well as architecture. All listed elements are generally considered within the domain of art history.<end_of_turn>",0
+Adrienne Bailon is an accountant.,false,false,". Adrienne Bailon is a well-known entertainer, singer, actress, and television personality. She is famous for being a member of the girl group 3LW, and later for her involvement in The Cheetah Girls and her hosting role on *The Real*. There is no publicly available information or credible sources indicating she is an accountant.<end_of_turn>",0
+System of a Down briefly disbanded in limbo.,not enough information,true,".
+
+System of a Down did enter a period of indefinite hiatus in 2005, which could be described as a ""limbo"" state. While they never officially announced a permanent breakup, the band members pursued solo projects and other endeavors, effectively putting System of a Down on hold. They reunited in 2010 and have occasionally released new music since then, but the initial period following 2005 genuinely fits the description of a disbandment ""in limbo",1
+Homeland is an American television spy thriller based on the Israeli television series Prisoners of War.,true,true,". Homeland is indeed an American television spy thriller that was adapted from the Israeli series ""Hatufim"" (Prisoners of War). The American version maintains the core premise of the Israeli original, featuring returning soldiers and their families dealing with the psychological toll of captivity.<end_of_turn>",0
+Beautiful reached number two on the Billboard Hot 100 in 2003.,not enough information,false,".
+The song ""Beautiful"" by Christina Aguilera was released in 2002 and peaked at number two on the Billboard Hot 100 chart in 2002, not 2003.<end_of_turn>",1
+Neal Schon was named in 1954.,not enough information,false,"Neal Schon was born on March 27, 1954. The claim states he was *named* in 1954, which is the same year he was born. While technically true that his naming occurred in 1954, the phrasing implies something else, and it is commonly understood that people are named at birth. Therefore, the claim is misleading and can be considered false in the context of how it's likely intended.<end_of_turn>",1
+The Boston Celtics play their home games at TD Garden.,true,true,".
+The Boston Celtics are a professional basketball team based in Boston, Massachusetts. TD Garden is the primary arena for both the Boston Celtics (NBA) and the Boston Bruins (NHL). Therefore, the claim that the Boston Celtics play their home games at TD Garden is accurate.<end_of_turn>",0
+The Ten Commandments is an epic film.,true,true,".
+The Ten Commandments (1956) is widely recognized as an epic film. It's a historical religious epic film released by Paramount Pictures, known for its grand scale, elaborate sets, and sweeping narrative covering the biblical story of Moses. It fits the definition of an epic film due to its length, scope, and historical/religious subject matter.<end_of_turn>",0
+Tetris has sold millions of physical copies.,true,true,".
+Tetris is one of the best-selling video games of all time. While it's difficult to pinpoint exact physical copy sales figures due to various versions and platforms over the years, estimates consistently place it well into the hundreds of millions of units sold across all formats, including physical copies. Numerous sources confirm its massive commercial success, solidifying the claim that it has sold millions of physical copies.<end_of_turn>",0
+Cyndi Lauper won the Best New Artist award at the 27th Grammy Awards in 1985.,true,true,"Cyndi Lauper was indeed the recipient of the Best New Artist award at the 27th Grammy Awards, held in 1985. This award recognized her significant impact and success with her debut album, ""She's So Unusual.""<end_of_turn>",0
+There is a movie called The Hunger Games.,true,true,". The Hunger Games is a very well-known movie series based on a book series of the same name. There are multiple films in the franchise, including ""The Hunger Games,"" ""The Hunger Games: Catching Fire,"" ""The Hunger Games: Mockingjay – Part 1,"" and ""The Hunger Games: Mockingjay – Part 2.""<end_of_turn>",0
+Ryan Gosling has been to a country in Africa.,true,true,".
+
+Ryan Gosling has publicly documented travels to South Africa. He was in Cape Town filming ""The Lion King"" in 2018 and has spoken about his experiences there. Therefore, the claim that he has been to a country in Africa is true.<end_of_turn>",0
+"Stranger Things is set in Bloomington, Indiana.",false,false,".
+
+While significant filming for Stranger Things took place in and around Atlanta, Georgia, and other locations, the show is explicitly set in the fictional town of Hawkins, Indiana. Bloomington, Indiana, is a real city, but it is not the setting for the series.<end_of_turn>",0
+Ryan Seacrest is a person.,true,true,"Ryan Seacrest is a well-known television and radio personality. He is a real person, widely recognized for his work as a host on shows like American Idol and Live with Kelly and Ryan. Therefore, the claim that Ryan Seacrest is a person is accurate.<end_of_turn>",0
+Puerto Rico is not an unincorporated territory of the United States.,false,false,".
+
+Puerto Rico is, in fact, an unincorporated territory of the United States. This designation means that while the U.S. exercises authority over the island, its residents do not have all the same rights as U.S. citizens living on the mainland. The U.S. Congress has plenary power over Puerto Rico, a key characteristic of unincorporated territories.<end_of_turn>",0
+Michael Giacchino composed the score for Doctor Strange.,true,true,Michael Giacchino did indeed compose the score for the film *Doctor Strange* (2016). He has a long history of working with Marvel and has scored multiple films in the Marvel Cinematic Universe.<end_of_turn>,0
+Stranger than Fiction is a film.,true,true,". Stranger Than Fiction is indeed a film released in 2006. It's a comedy-drama starring Will Ferrell, Maggie Gyllenhaal, and Dustin Hoffman.<end_of_turn>",0
+Chris Hemsworth appeared in A Perfect Getaway.,true,true,. Chris Hemsworth did indeed appear in *A Perfect Getaway* (2009). He played the role of Nick. The film's cast list confirms his involvement.<end_of_turn>,0
+Selena recorded music.,true,true,"Selena Quintanilla-Pérez, known simply as Selena, was a hugely successful singer. She recorded and released multiple albums throughout her career, achieving significant commercial success and critical acclaim. Therefore, the claim that she recorded music is definitively true.<end_of_turn>",0
+John Wick: Chapter 2 was theatrically released in the Oregon.,not enough information,true,".
+John Wick: Chapter 2 was released theatrically on February 10, 2017, in the United States. Oregon is a state within the United States, therefore it would have been included in the wide theatrical release.<end_of_turn>",1
+"Robert J. O'Neill was born April 10, 1976.",true,true,"Robert J. O'Neill's birthdate is widely reported as April 10, 1976, by numerous reputable sources including news articles, his official website, and biographical accounts.<end_of_turn>",0
+Afghanistan is the source of the Kushan dynasty.,not enough information,false,".
+
+The Kushan dynasty's origins are complex and debated, but they did *not* originate in Afghanistan. They were a nomadic group, likely of Yuezhi origin (an Indo-European people who migrated from Central Asia), who initially settled in the Tarim Basin (present-day Xinjiang, China) before expanding westward. While the Kushan Empire did encompass parts of Afghanistan and ruled over it for a period, their initial homeland and the genesis of the dynasty lie further north and",1
+Marilyn Monroe worked with Warner Brothers.,not enough information,true,". Marilyn Monroe began her film career at 20th Century Fox, but she did indeed work with Warner Brothers. She appeared in several films with Warner Brothers between 1949 and 1953, including ""The Asphalt Jungle,"" ""Johnny Allegro,"" ""We're Not Married,"" ""Love Nest,"" and ""Niagara.""<end_of_turn>",1
+The Silence of the Lambs was a film starring Scott Glenn.,true,false,".
+The Silence of the Lambs (1991) starred Jodie Foster, Anthony Hopkins, and Ted Levine, among others. Scott Glenn did not appear in the film. He is a well-known actor, but not in this particular movie.<end_of_turn>",1
+Peggy Sue Got Married is a Egyptian film released in 1986.,false,false,".
+The film ""Peggy Sue Got Married"" was released in 1986, but it is an American film, not an Egyptian film. It was directed by Francis Ford Coppola and starred Kathleen Turner. There is no evidence to suggest it is an Egyptian production.<end_of_turn>",0
+Andy Roddick lost 5 Master Series between 2002 and 2010.,false,true,"Andy Roddick did lose 5 Master 1000 (formerly known as Master Series) events between 2002 and 2010. Here's a breakdown:
+
+*   **2003 Indian Wells:** Lost to Rainer Schuettler
+*   **2003 Miami:** Lost to Andre Agassi
+*   **2004 Indian Wells:** Lost to Roger Federer
+*   **2006 Miami:** Lost",1
+"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",false,false,"
+Yoko Ono and John Lennon did indeed have two week-long Bed-Ins for Peace in 1969. The first was from March 26 to April 2 at the Hilton Hotel in Amsterdam. The second was from May 30 to June 2 at the Montreal Hotel in Montreal. These were highly publicized events intended to promote peace during the Vietnam War.
+
+
+
+<end_of_turn>",0
+Tupac Shakur was born Lesane Parish Crooks.,true,true,".Tupac Shakur was indeed born Lesane Parish Crooks on June 16, 1971, in New York City. He later legally changed his name to Tupac Amaru Shakur at the age of 12.<end_of_turn>",0
+Harold Ramis was a veteran.,not enough information,false,". Harold Ramis was a highly accomplished and celebrated filmmaker, comedian, and actor. However, there's no public record or credible information to suggest he served in the military as a veteran. His biographical information consistently focuses on his education and career in the entertainment industry.<end_of_turn>",1
+"The Jim Henson Company produced The Muppet Movie, The Dark Crystal, and Labyrinth.",true,true,".
+The Jim Henson Company was indeed the production company behind all three films: *The Muppet Movie* (1979), *The Dark Crystal* (1982), and *Labyrinth* (1986). Jim Henson was heavily involved in all three projects, either as a director, puppeteer, or creative force.<end_of_turn>",0
+United Nations was relocated to the United States in 1945.,not enough information,false,".
+The United Nations was established in 1945, but its headquarters were initially in London. In 1946, after negotiations, the UN General Assembly voted to establish New York City as the headquarters. While a significant portion of the UN's operations are based in the United States, the organization itself wasn't ""relocated"" there; it was founded and then subsequently chose New York as its headquarters.<end_of_turn>",1
+Whoopi Goldberg co-produced an American dance tournament.,not enough information,true,".
+Whoopi Goldberg co-produced the American dance competition series ""So You Think You Can Dance."" This is a well-documented fact, confirmed by numerous sources including the show's history and interviews with Goldberg herself.<end_of_turn>",1
+Slovenia uses the euro.,true,true,"Slovenia adopted the euro as its currency on January 1, 2007, and is a member of the Eurozone.<end_of_turn>",0
+Iowa is a part of the Midwestern United States.,true,true,Iowa is consistently recognized as one of the Midwestern states in the United States. Geographic and cultural factors support this classification.<end_of_turn>,0
+Keith Urban is a person who sings.,not enough information,true,". Keith Urban is a well-known country music singer and songwriter. He has released numerous successful albums and singles, and is recognized globally for his musical talent.<end_of_turn>",1
+Hotell is owned by Lisa Langseth.,not enough information,not enough information,".
+
+The name ""Hotell"" is a generic term for ""hotel"" in Norwegian. Without more context, it's impossible to determine if a specific hotel named ""Hotell"" is owned by Lisa Langseth. There are likely many hotels with that name or a similar name in Norway, and ownership details are not universally public knowledge.<end_of_turn>",0
+Saratoga is an American film from 1937.,true,true,".
+
+Saratoga is indeed an American film released in 1937. It's a romantic comedy-drama starring Jean Harlow and Clark Gable, centered around the world of horse racing. Multiple reputable sources (IMDb, AFI Catalog, etc.) confirm this information.<end_of_turn>",0
+J. Howard Marshall was a baby.,true,false,"
+J. Howard Marshall was a real person who lived from 1900 to 1990. He was a businessman and oil tycoon. Babies are, by definition, very young children. Therefore, it is factually incorrect to state that J. Howard Marshall was a baby.<end_of_turn>",1
+Grace Jones is a dancer.,false,true,". Grace Jones is a multifaceted performer known for her work as a singer, model, actress, and dancer. She has a distinctive and impactful dance style incorporated into her performances and music videos.<end_of_turn>",1
+Lisbon has a population larger than 1.,true,true,".
+
+Lisbon is the capital and largest city in Portugal. Its population is significantly larger than 1. According to recent estimates, the city proper has a population of over 500,000, and the Lisbon metropolitan area has a population of over 2.8 million. Therefore, the claim that Lisbon has a population larger than 1 is undeniably true.<end_of_turn>",0
+Willie Nelson dropped out of college after three years.,false,true,Willie Nelson attended Baylor University and Abbott Junior College but did not earn a degree from either institution. He left Baylor after three years to pursue a career in music.<end_of_turn>,1
+Malcolm Young was the co-founder of Australian hard rock band AC/DC.,true,true,". Malcolm Young was indeed a co-founder of AC/DC. He, along with his brother Angus Young, formed the band in Sydney, Australia, in 1973. Malcolm served as the band's rhythm guitarist and a crucial songwriter throughout their career.<end_of_turn>",0
+Nice & Slow is a jazz single.,not enough information,false,".
+""Nice & Slow"" is a song by Usher featuring Jadakiss, released in 2007. It's an R&B song, not a jazz single. While jazz elements might be present in some R&B music, the song itself is categorized and known as R&B.<end_of_turn>",1
+Newfoundland and Labrador is the most linguistically homogeneous of Canada.,true,false,".
+
+Newfoundland and Labrador has a unique linguistic history, with a significant population speaking a variety of English dialects influenced by Irish, Scottish, and West Country English. While there's a strong dominance of English, it's not linguistically homogeneous. Other provinces like Manitoba or Prince Edward Island exhibit a greater degree of linguistic homogeneity, with a much higher proportion of the population speaking only English and fewer heritage languages. Furthermore, there are Indigenous languages spoken in Newfoundland and Labrador, demonstrating linguistic diversity",1
+Furia is adapted from a short story by Anna Politkovskaya.,false,false,".
+
+Furia (also known as Rage) is a 2022 film directed by Dominik Moll. It is based on the novel ""La Rage de la vie"" by Robert Dantec, not a short story by Anna Politkovskaya. Politkovskaya was a Russian journalist and human rights activist known for her coverage of the Chechen wars, but she did not write the source material for the film.<end_of_turn>",0
+One state of the United States has Russia to its west.,true,true,". Alaska, a state of the United States, shares a maritime border with Russia (specifically, the Chukchi Sea). Russia's territories lie to the west of Alaska.<end_of_turn>",0
+Sophie Turner was born in the 1990s.,true,true,"Sophie Turner was born on February 21, 1996. The 1990s span from 1990 to 1999. Therefore, she was indeed born in the 1990s.<end_of_turn>",0
+Mother Teresa was made a saint by the church.,true,true,". Mother Teresa was canonized as a saint by the Catholic Church on September 4, 2016, by Pope Francis. The process involved a lengthy investigation into her life and reputation for holiness, including the recognition of miracles attributed to her intercession.<end_of_turn>",0
+The Smurfs (film) was released.,true,not enough information,"
+The claim states ""The Smurfs (film) was released..."" but doesn't specify *when* it was released. To determine if the claim is true or false, we need a date to compare against. Without a release date provided, we cannot verify its accuracy.<end_of_turn>",1
+C. S. Forester's first name was Carl.,false,false,". C. S. Forester's real first name was Cecil. The ""C. S."" was used as an abbreviation of his given names, Cecil Scott. Numerous biographical sources confirm this.<end_of_turn>",0
+Kong: Skull Island is a book.,false,false,".
+Kong: Skull Island is a 2017 American monster film. It is based on the 2013 novel *Skull Island* by Hiroshi Takada, which itself was inspired by the 1962 film *King Kong vs. Godzilla*. However, *Kong: Skull Island* itself is not a book; it is a movie.<end_of_turn>",0
+The Challenge was a scripted show.,false,false,". While ""The Challenge"" incorporates elements of competition and strategic gameplay, it is not entirely scripted. The producers set up challenges and create scenarios to foster conflict and drama, but the contestants' reactions, alliances, and personal interactions are genuine. While editing can shape the narrative, the core events and relationships are not pre-planned or rehearsed.<end_of_turn>",0
+Berlin is the capital of Germany.,true,true,. Berlin is indeed the capital of Germany. It serves as the center of government and is the largest city in the country.<end_of_turn>,0
+South Korea has a highly educated workforce.,true,true,"South Korea consistently ranks high in international assessments of education and boasts a remarkably high literacy rate (nearly 100%). A significant percentage of the population holds tertiary education degrees, and the country places a strong emphasis on academic achievement. Data from organizations like the OECD and UNESCO confirm South Korea's well-educated workforce.<end_of_turn>",0
+Jimmy Carter led the international boycott of the 2010 Olympics.,not enough information,false,".
+
+Here's the breakdown: Jimmy Carter is known for his work in diplomacy and human rights, and has been involved in international conflict resolution. However, he was not the leader of the boycott of the 2010 Winter Olympics. The 2010 Winter Olympics in Vancouver were not subject to a widespread international boycott. Some individual athletes or groups expressed concerns about human rights issues in China (regarding the 2008 Summer Olympics), but there was no organized",1
+Hulk(comics) is a cooking recipe published by Marvel Comics recipe books.,not enough information,false,".
+The Hulk is a fictional superhero character appearing in Marvel Comics. He is not a cooking recipe. Marvel Comics does publish various books, but none of them feature ""Hulk"" as a cooking recipe. The name is associated with a powerful, green-skinned character known for his strength and rage.<end_of_turn>",1
+"Hacksaw Ridge came out in America on November 4, 2016.",true,true,"Hacksaw Ridge was indeed released in the United States on November 4, 2016. This is a widely documented fact confirmed by multiple sources, including film databases like IMDb and Box Office Mojo.<end_of_turn>",0
+The blue-ringed octopus hunts sharks.,not enough information,false,".
+The blue-ringed octopus is a tiny, venomous creature known for its stunning blue rings. While its venom is incredibly potent and dangerous to humans, it primarily preys on small crabs, shrimp, and other small crustaceans. Sharks are much larger and pose a threat to the octopus, not the other way around. There is no evidence to suggest that blue-ringed octopuses hunt sharks.<end_of_turn>",1
+Buddy Holly's dog's name was Tito Rodriguez.,not enough information,false,". Buddy Holly owned a terrier named Lubbock, named after his hometown. There is no reliable information suggesting his dog's name was Tito Rodriguez. Tito Rodriguez was a famous Latin percussionist.<end_of_turn>",1
+Michael Fassbender is an actor.,true,true,"Michael Fassbender is a well-known and highly regarded actor. He has starred in numerous films across various genres, including ""X-Men,"" ""Prometheus,"" and ""12 Years a Slave."" His acting career is widely documented and confirmed.<end_of_turn>",0
+Red Headed Stranger is a movie.,false,true,".
+""Red Headed Stranger"" is a 1975 American Western film starring Willie Nelson. It was directed by Stuart Rosenberg and is based on the 1975 concept album of the same name by Nelson.<end_of_turn>",1
+Richard Eyre was born on an island.,not enough information,false,"Richard Eyre was born in Hulme, Manchester, England, which is not an island. Biographical information readily available online confirms his birthplace.<end_of_turn>",1
+Paul Bettany has played Vision in at least two works.,true,true,"Paul Bettany portrayed Vision in several works within the Marvel Cinematic Universe (MCU). He played Vision in *Avengers: Age of Ultron*, *Captain America: Civil War*, *Avengers: Infinity War*, *Avengers: Endgame*, and *WandaVision*. Therefore, the claim that he has played Vision in at least two works is accurate.<end_of_turn>",0
+Scotland's Hebrides is widespread and diverse with many islands.,true,true,". The Hebrides are an archipelago of islands off the west coast of Scotland. They are indeed widespread, comprising numerous islands (both inhabited and uninhabited), and exhibit a diverse range of landscapes, cultures, and ecosystems. The Inner and Outer Hebrides are the two main groupings, further subdividing into many individual islands.<end_of_turn>",0
+Ricky Martin has cried on TV.,not enough information,true,".
+
+Ricky Martin has publicly acknowledged crying on television during an interview about his experiences with his father's disapproval of his sexuality. This occurred on ""The Oprah Winfrey Show"" in 2010. Numerous news outlets reported on this event at the time, confirming the claim.<end_of_turn>",1
+Uzbekistan is a part of the Commonwealth of Independent States (CIS).,true,true,".
+Uzbekistan is indeed a member of the Commonwealth of Independent States (CIS). While it has suspended its participation in some CIS bodies, it remains a member state.<end_of_turn>",0
+Paul Wesley is a professional alias.,not enough information,false,"Paul Wesley was born Paul Thomas Wesley. ""Wesley"" is his family name, not a chosen alias. He has publicly shared details about his upbringing and family, confirming his birth name and identity. Therefore, the claim that it's a professional alias is incorrect.<end_of_turn>",1
+"Charles, Prince of Wales is patron of numerous other organizations.",true,true,". Charles, now King Charles III, has been a patron of a vast number of organizations throughout his life. These span a wide range of interests, including environmental conservation, arts and culture, youth development, and healthcare. Numerous lists and articles document this extensive patronage, confirming the claim.<end_of_turn>",0
+Chester Bennington is not a singer.,false,false,Chester Bennington was the lead vocalist for the rock band Linkin Park from 1998 until his death in 2017. He was widely recognized as a singer and his vocal performances were a defining characteristic of Linkin Park's music.<end_of_turn>,0
+Vincent Cassel played Jacques Mesrine in at least two films.,true,true,".
+Vincent Cassel famously played the French criminal Jacques Mesrine in two films: *Mesrine* (2008) and *Mesrine: Killer Instinct* (2008). These were actually two parts of a single film, released separately for theatrical distribution.<end_of_turn>",0
+Pope John Paul II co-stars many actors besides Christopher Lee.,true,true,".
+
+Pope John Paul II (Karol Wojtyła) appeared in the film *The Scarlet and the Black* (2003). Christopher Lee played the role of Wilhelm Hoegl in this film. The film features numerous other actors including Jonathan Pryce, Nina Racovscaia, and Alessandro Mancini. Therefore, the claim that Pope John Paul II co-stars with many actors besides Christopher Lee is accurate.<end_of_turn>",0
+David Beckham has zero middle names.,false,true,". David Beckham's full legal name is David Robert Joseph Beckham. While ""Robert Joseph"" are his middle names, the claim stating he has *zero* middle names is demonstrably false. He has two middle names.<end_of_turn>",1
+Indiana Jones has only been portrayed by Harrison Ford.,false,false,".
+
+While Harrison Ford is overwhelmingly associated with the role of Indiana Jones and has portrayed him in the majority of films, Sean Patrick Flanery played Indiana Jones in ""Indiana Jones and the Young Indiana Jones Chronicles"" television series. Therefore, the claim that Harrison Ford is the *only* person to have portrayed the character is false.<end_of_turn>",0
+Brian Wilson was part of the Beach Boys.,true,true,". Brian Wilson is a founding member of the Beach Boys and served as their songwriter, producer, and de facto leader for much of the band's career. He is arguably the most important creative force behind the group's success.<end_of_turn>",0
+The Existence of God has been argued through the Five Ways.,not enough information,true,".
+The claim is true. The ""Five Ways"" are a series of philosophical arguments for the existence of God, presented by Thomas Aquinas in his *Summa Theologica*. These arguments are: the Argument from Motion, the Argument from Efficient Cause, the Argument from Contingency, the Argument from Degrees of Perfection, and the Argument from Teleology (or Design). Therefore, the existence of God *has* been argued through the Five Ways.<end_of_turn>",1
+The Great Gatsby centers on a youthful person with over a million dollars.,true,false,".The Great Gatsby centers on Jay Gatsby, who amasses a fortune, but it's not explicitly stated he has ""over a million dollars."" While he is wealthy, the exact amount is never definitively confirmed in the novel, and his wealth is more about its source (likely illicit) and the extravagant displays it allows than a specific dollar figure exceeding a million.<end_of_turn>",1
+Shane Black and Chris Miller wrote Iron Man 3.,false,true,". Shane Black is credited as the writer of Iron Man 3, while Drew Pearce also contributed to the screenplay. Chris Miller is not credited as a writer on the film.<end_of_turn>",1
+"La La Anthony was conceived on June 25th, 1979.",false,true,". La La Anthony's birthdate is widely and consistently reported as June 25, 1979, across numerous reliable sources including IMDb, Biography.com, and Wikipedia.<end_of_turn>",1
+Led Zeppelin is a band.,true,true,". Led Zeppelin is a very well-known and historically significant British rock band, formed in 1968. Their existence and status as a band are widely documented and accepted.<end_of_turn>",0
+"Richard Harris was born on October 25, 2002.",true,false,"Richard Harris was a well-known actor who passed away in 2002. Therefore, he could not have been born in 2002. His actual birthdate was October 25, 1930.<end_of_turn>",1
+The Fosters is a television series.,true,true,. The Fosters was indeed a television series that aired on ABC Family (now Freeform) from 2013 to 2018. It followed the story of a blended family consisting of a lesbian couple and their children.<end_of_turn>,0
+Blair is Jonathan Hensleigh's middle name.,true,false,". Jonathan Hensleigh's full name is Jonathan David Hensleigh. There is no record of ""Blair"" being his middle name.<end_of_turn>",1
+Filmfare is about cheese.,false,false,Filmfare is a well-known Indian magazine and awards ceremony that recognizes talent in the Hindi film industry (Bollywood). It has absolutely nothing to do with cheese. The claim is factually incorrect.<end_of_turn>,0
+Buckingham Palace lacks brightly colored scagliola.,false,false,".
+
+Scagliola is a decorative composite material that mimics marble and often incorporates vibrant colors. Buckingham Palace features extensive use of scagliola, particularly in the Music Room, which is renowned for its elaborate and brightly colored decorations. Therefore, the claim that Buckingham Palace lacks brightly colored scagliola is false.<end_of_turn>",0
+Sarah Paulson makes an appearance in What Women Want.,true,false,".
+
+Sarah Paulson did not appear in the movie ""What Women Want."" The film stars Mel Gibson and Helen Hunt. There is no record of Sarah Paulson being involved in the cast or crew of this movie.<end_of_turn>",1
+David Harbour is an American.,true,true,". David Harbour was born in New York City, New York, which is in the United States. Therefore, he is an American citizen.<end_of_turn>",0
+Nicole Scherzinger toured 15 times.,not enough information,not enough information,".
+The claim ""Nicole Scherzinger toured 15 times"" is difficult to verify without a comprehensive record of her touring history. While she has been a performer for many years and has undertaken numerous tours with the Pussycat Dolls and as a solo artist, confirming that she has toured exactly 15 times requires a detailed breakdown of every tour she has participated in, which isn't readily available or easily searchable. Therefore, we don't have enough information to definitively",0
+The terrain of Kazakhstan includes taiga.,true,false,".
+Kazakhstan is largely characterized by steppes, deserts, and mountains. Taiga, which is a biome dominated by coniferous forests, is primarily found in Russia, Canada, and Scandinavia, among other regions. While Kazakhstan does have forests, they are mostly deciduous and located in the northern and southeastern regions, not the vast coniferous taiga forests.<end_of_turn>",1
+Sade (singer) has a song called London.,not enough information,true,". Sade, the singer, does indeed have a song called ""London."" It's a popular track from her 1985 album *Diamond Life*.<end_of_turn>",1
+"José María Chacón surrendered the island of Trinidad in 1797, one year before his death.",false,true,"José María Chacón did surrender the island of Trinidad to the British in 1797. He died in 1798. Therefore, the claim that he surrendered Trinidad in 1797, one year before his death, is accurate.<end_of_turn>",1
+Liverpool F.C. was valued at $1.55 billion at one point.,true,true,".
+
+Several reputable sources, including Forbes, have reported valuations of Liverpool F.C. exceeding $1.5 billion. Forbes valued Liverpool at $1.55 billion in 2021, and subsequent valuations have continued to be in that range, reflecting the club's brand strength, revenue generation, and on-field success. Therefore, the claim is accurate.<end_of_turn>",0
+Land Rover makes cars.,true,true,". Land Rover is a British brand of predominantly four-wheel-drive, off-road capable vehicles, and is a manufacturer of cars. They are now part of Jaguar Land Rover, which is itself owned by Tata Motors.<end_of_turn>",0
+Sully is a form of media.,true,true,".
+""Sully"" refers to the movie *Sully*, which is a film (a form of media). Therefore, the claim that Sully is a form of media is true.<end_of_turn>",0
+Stanley Tucci performed in an television series.,true,true,". Stanley Tucci has a long and extensive career in television. He has appeared in numerous television series, including ""ER,"" ""Big Love,"" ""30 Rock,"" ""Feud,"" and most recently, ""Central Park."" Therefore, the claim is demonstrably true.<end_of_turn>",0
+Martin Scorsese worked on commission.,not enough information,true,". Scorsese has consistently worked on commission throughout his career. This means he's been hired by studios, production companies, or individuals to create films based on their specific requests, budgets, and desired outcomes. While he maintains a strong directorial vision, the initial engagement and funding often involve a commission-based arrangement.<end_of_turn>",1
+Brock Lesnar married Randy Couture.,false,false,"
+Brock Lesnar is married to Sable Reese Lesnar. Randy Couture has been married three times, but never to Brock Lesnar. There is no record or credible information to suggest they have ever been married.<end_of_turn>",0
+Snowden's cast includes two actors born in 1934.,not enough information,not enough information,".
+
+To determine if the claim is true, we need to know who is in Snowden's cast and their birthdates. The query does not provide this information. Without a cast list and birthdates, we cannot verify if two actors born in 1934 are included.<end_of_turn>",0
+Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,not enough information,false,"Tiger Woods did not have an uncontested victory at the Arnold Palmer Invitational. While he won the tournament in 2018, he was closely challenged by several players, including Francesco Molinari, who finished just one stroke behind Woods. Therefore, the victory was not uncontested.<end_of_turn>",1
+The Khmer Empire was not weak.,true,false,".
+
+The Khmer Empire, while enduring for centuries and achieving remarkable feats like constructing Angkor Wat, experienced periods of significant decline and weakness. Factors contributing to this included: warfare with neighboring kingdoms (Champa, Siam), internal power struggles, environmental issues (water management problems leading to droughts and floods), and the eventual shift in trade routes away from Angkor. While it wasn't *always* weak, claiming it was ""not weak"" ignores substantial historical evidence of vulnerability and decline.<end_of_turn>",1
+On the Road (film) premiered at a film festival.,true,true,".
+
+The film ""On the Road"" (2012), directed by Walter Salles, did indeed premiere at the 2012 Cannes Film Festival. It was presented there out of competition. Therefore, the claim is true.<end_of_turn>",0
+Bob Dylan has been inducted into four different colleges.,not enough information,true,".
+
+Bob Dylan has received honorary degrees from numerous colleges and universities. Here's a list demonstrating he's been inducted into at least four:
+
+1.  Princeton University (1992)
+2.  University of St. Andrews (2000)
+3.  University of Oxford (2004)
+4.  Bard College (2006)
+
+There are many more, but four is enough to confirm the claim as true",1
+Paramore's co-founders left the band in March 2010.,true,false,".
+
+Here's the explanation: While there were significant changes within Paramore around 2010, the co-founders did not all leave in March 2010. Josh Farro left in April 2010, and Zac Farro followed shortly after in September 2010. Hayley Williams and Taylor York (who wasn't a co-founder initially but became a crucial member) remained with the band. Therefore, the statement that all",1
+Peter Davison has been in a BBC show.,true,true,". Peter Davison is widely known for his role as the fifth Doctor in the long-running BBC science fiction show, *Doctor Who*. He appeared in numerous episodes from 1982 to 1984, and has returned for various specials and appearances since then, all under the BBC's production.<end_of_turn>",0
+"21 Jump Street was released June 16, 2012.",false,true,".
+According to multiple sources, including IMDb, Box Office Mojo, and Wikipedia, the film *21 Jump Street* was indeed released on June 16, 2012, in the United States.<end_of_turn>",1
+"The collections of the Philadelphia Museum of Art contain over 240,000 objects.",true,true,"The Philadelphia Museum of Art's website states that its collections include over 240,000 objects. This directly supports the claim.<end_of_turn>",0
+Dustin Hoffman is an award-winning actor.,true,true,". Dustin Hoffman has received numerous prestigious awards throughout his career, including two Academy Awards (Best Actor for *Kramer vs. Kramer* and Best Actor for *Rain Man*), multiple Golden Globe Awards, a Screen Actors Guild Award, and a BAFTA Award. Therefore, the claim that he is an award-winning actor is demonstrably true.<end_of_turn>",0
+T. J. Miller was featured in Deadpool 2.,true,true,. T.J. Miller played Weasel in both Deadpool and Deadpool 2. His character was a significant part of both films.<end_of_turn>,0
+Chris Terrio was born in Kansas.,not enough information,false,"Chris Terrio was born in New York City. Numerous reputable sources, including his biography on IMDb and articles detailing his career, confirm his place of birth.
+
+
+
+<end_of_turn>",1
+Stephen Hawking is an Honorary Fellow of the Royal Society of Chemistry.,not enough information,false,".
+
+While Stephen Hawking was a renowned physicist and a Fellow of the Royal Society (a different organization), there's no record of him ever being an Honorary Fellow of the Royal Society of Chemistry. The Royal Society focuses on physics and mathematics, while the Royal Society of Chemistry focuses on chemical sciences. Therefore, the claim is false.<end_of_turn>",1
+Stephon Marbury plays basketball in America.,false,false,". Stephon Marbury was a prominent basketball player in the NBA (America) earlier in his career. However, he later went on to play professionally in China for several years, notably for the Beijing Ducks. He is now retired and lives in China. Therefore, the claim that he *currently* plays basketball in America is false.<end_of_turn>",0
+Tiger Woods is a bowler.,not enough information,false,Tiger Woods is a world-renowned professional golfer. There is no credible information to suggest he is a bowler. His career and public image are entirely centered around golf.<end_of_turn>,1
+Sense and Sensibility was published in the summer of 1811.,not enough information,false,". Sense and Sensibility was first published on 30 December 1811, not in the summer. It was published by Thomas Egerton, Whitehall, and Richard Bentley, London.<end_of_turn>",1
+CP affects people.,true,true,".
+
+""CP"" most likely refers to Cerebral Palsy, a group of disorders that affect a person's ability to move and maintain balance and posture. Since Cerebral Palsy demonstrably impacts individuals, the statement ""CP affects people"" is true.<end_of_turn>",0
+Alfred Hitchcock is a person.,true,true,". Alfred Hitchcock was a renowned film director, producer, and screenwriter – a real person. He is widely considered one of the greatest filmmakers in history.<end_of_turn>",0
+Julius Caesar is only a book.,false,false,".
+Julius Caesar was a real historical figure, a Roman general and statesman. While there is a famous play titled ""Julius Caesar"" by William Shakespeare, the claim that Julius Caesar *is only* a book is incorrect. He lived from 100 BC to 44 BC and had a significant impact on Roman history.<end_of_turn>",0
+Pulp Fiction is directed by a male.,true,true,". Quentin Tarantino, the director of Pulp Fiction, is male. This is widely known and easily verifiable through various sources like IMDb, Wikipedia, and film databases.<end_of_turn>",0
+Absolute Beginners was directed by Hitchcock.,false,false,". Alfred Hitchcock was a renowned director known for suspense and thriller films like ""Psycho"" and ""Vertigo."" ""Absolute Beginners"" (1986) is a British musical film directed by Julian Temple. Therefore, the claim that Hitchcock directed ""Absolute Beginners"" is incorrect.<end_of_turn>",0
+No Reservations got a mixed reception from critics.,true,true,".
+
+The film ""No Reservations"" (released as ""No Reservations"" in the US and ""Casual Encounters"" in some other territories) received mixed reviews from critics. Review aggregators Rotten Tomatoes reports a 64% approval rating based on 143 reviews, with an average rating of 6.3/10. Metacritic assigned a score of 54 out of 100, based on 32 critics, indicating ""mixed or average reviews",0
+Claire Danes is wedded to an actor from England.,true,true,". Claire Danes is married to Hugh Dancy, who is an actor from England. He was born in Stockport, England.<end_of_turn>",0
+Dangerous Liaisons is based on Christopher Hampton's novel.,false,true,".
+
+The film *Dangerous Liaisons* (1988) is indeed based on Christopher Hampton's 1982 play, *Les Liaisons Dangereuses*. Hampton's play, in turn, was adapted from the 1782 epistolary novel *Les Liaisons Dangereuses* by Choderlos de Laclos. Therefore, the claim that the film is based on Christopher Hampton's novel is accurate.<end_of_turn>",1
+The Academy Awards are an annual event.,true,true,"The Academy Awards, also known as the Oscars, are indeed an annual event. The Academy of Motion Picture Arts and Sciences has held the awards ceremony every year since 1929, with only a few exceptions due to major world events like World War II.<end_of_turn>",0
+Greyson Chance is a politician.,not enough information,false,. Greyson Chance is a singer and songwriter who gained popularity through YouTube. There is no public information or record of him being involved in politics or holding any political office.<end_of_turn>,1
+Mirka Federer is a former professional video game player.,not enough information,false,".
+The claim references ""Mirka Federer,"" which is the name of Mirka Vavrinec, the wife of professional tennis player Roger Federer. She is a former professional volleyball player, not a video game player. Therefore, the claim is false.<end_of_turn>",1
+Hubert Humphrey became the DFL candidate for mayor of a city.,true,true,". Hubert Humphrey did indeed become the Democratic-Farmer-Labor (DFL) candidate for mayor of Minneapolis, Minnesota. He served as mayor of Minneapolis from 1945 to 1949 before entering federal politics.<end_of_turn>",0
+Mariah Carey was named on the 27th.,not enough information,not enough information,".
+The claim ""Mariah Carey was named on the 27th"" is too vague to determine its truthfulness. It doesn't specify what she was named *on* the 27th of—a list, an award, a publication, etc. Without further context, it's impossible to verify if the statement is true or false.<end_of_turn>",0
+Krysten Ritter played a role on Veronica Mars on the Disney channel.,not enough information,false,".
+Krysten Ritter did not appear on ""Veronica Mars"" which aired on the Disney Channel. ""Veronica Mars"" originally aired on UPN and The CW, not Disney Channel. Krysten Ritter has appeared in numerous television shows, but not this one.<end_of_turn>",1
+Alex Rodriguez has 666 home runs.,true,false,. Alex Rodriguez finished his MLB career with 696 home runs. The claim of 666 is incorrect.<end_of_turn>,1
+Friendship has been studied in academic fields.,true,true,".Friendship is a complex social phenomenon that has been examined across various academic disciplines, including psychology, sociology, anthropology, communication studies, and philosophy. Numerous studies, theories, and research projects have explored the nature of friendships, their development, their impact on well-being, and their role in social structures.<end_of_turn>",0
+Judd Apatow is a person who writes.,true,true,". Judd Apatow is a well-known filmmaker and producer, but he is also a prolific writer. He has written numerous films and television shows, including ""Knocked Up,"" ""Superbad,"" ""The 40-Year-Old Virgin,"" and ""Curb Your Enthusiasm."" Therefore, the claim that Judd Apatow is a person who writes is accurate.<end_of_turn>",0
+Massachusetts is far away from Rhode Island.,false,false,"Massachusetts and Rhode Island are neighboring states in the northeastern United States. They share a border and are relatively close to each other geographically. Therefore, the claim that Massachusetts is ""far away"" from Rhode Island is incorrect.<end_of_turn>",0
+Giancarlo Stanton was in the 2017 MLB draft.,false,false,". Giancarlo Stanton was drafted by the Florida Marlins in the first round of the 2011 MLB draft, not the 2017 draft. He had already established himself as a major league player by 2017.<end_of_turn>",0
+Chris Pine appeared in Wonder Woman (2017 film).,true,true,". Chris Pine played the character Steve Trevor in the 2017 film *Wonder Woman*. He was a significant character in the movie, appearing throughout the storyline.<end_of_turn>",0
+Trevor Noah hosts a news satire show.,true,true,"Trevor Noah is widely known for hosting ""The Daily Show,"" a news satire television program, from 2015 to 2022. Therefore, the claim that he hosts a news satire show is accurate.<end_of_turn>",0
+Lucas starred an actor that died on March 10.,true,not enough information,".
+
+The claim mentions ""Lucas"" and an actor who died on March 10th. However, it doesn't specify *which* Lucas is being referred to. There have been multiple actors named Lucas who have lived and died. Without knowing which Lucas is intended, it's impossible to determine if the claim about a death on March 10th is accurate.<end_of_turn>",1
+Ryan Phillippe refused to perform in the soap opera One Life to Live.,false,true,".
+
+Ryan Phillippe was indeed offered a role on ""One Life to Live"" in 1995, but he turned it down. He has stated in interviews that he declined the offer to pursue other opportunities, which ultimately led to his role in ""Cruel Intentions."" Numerous sources confirm this refusal, including articles and interviews with Phillippe himself.<end_of_turn>",1
+Sean Connery never won an Academy Award.,false,false,". Sean Connery won an Academy Award for Best Supporting Actor in 1988 for his role in ""The Untouchables."" While he received nominations prior to this, he did indeed win one.<end_of_turn>",0
+Venom has since become less of an antihero.,false,true,"Venom's character arc has shifted significantly over the years. Initially, Eddie Brock's Venom was a more straightforward antihero, often acting as a lethal protector but with questionable methods. However, recent storylines, particularly in the Eddie Brock Venom series, have seen him leaning more heavily into outright villainy and even cosmic horror elements, embracing a darker, more chaotic persona. While vestiges of his protective nature remain, his actions are increasingly self-serving and destructive, distancing him from the anti",1
+"Overwatch is a video game in which players gain cosmetic awards and it assigns players into two teams of six, each player with a style of play known as Offense, Defense, Tank, and Support.",true,true,"Overwatch is indeed a video game where players earn cosmetic awards (skins, emotes, etc.). It's structured around two teams of six players, and each player chooses a hero from one of four roles: Offense, Defense, Tank, and Support. These roles define their style of play.<end_of_turn>",0
+Lily James has been on TV.,true,true,". Lily James is a well-known actress with a substantial television career. She starred in the miniseries ""Downton Abbey,"" ""The Serpent,"" ""Pam & Tommy,"" and many other television projects. Therefore, the claim that she has been on TV is definitively true.<end_of_turn>",0
+Helen Gardner studied art history from France.,not enough information,false,". Helen Gardner studied art history at the University of Chicago and Smith College in the United States. While she became a leading expert on Renaissance art and spent considerable time studying and writing about Italian art, there's no record of her formally studying art history in France.<end_of_turn>",1
+Jing Tian date of birth is in July.,true,false,"Jing Tian's date of birth is November 29, 1985. This information is readily available from multiple reliable sources like IMDb, Wikipedia, and news articles. Therefore, the claim that her birthday is in July is false.<end_of_turn>",1
+Jennifer Aniston's parents are Fred and Wilma Flintstone.,false,false,Jennifer Aniston's parents are John Aniston and Nancy Dow. Fred and Wilma Flintstone are fictional characters from the animated television show *The Flintstones*. There is no connection between Jennifer Aniston and those characters.<end_of_turn>,0
+The Peloponnesian War was won by Sparta.,true,true,". The Peloponnesian War (431-404 BC) was a conflict between Athens and Sparta and their respective allies. Sparta, leading the Peloponnesian League, ultimately defeated Athens, bringing an end to Athenian dominance and establishing Spartan hegemony over Greece for a period.<end_of_turn>",0
+Isis had a temple at Behbeit El Hagar.,true,true,". Archaeological excavations at Behbeit El Hagar have revealed the remains of a significant temple dedicated to Isis, dating back to the Ptolemaic and Roman periods. Numerous artifacts and architectural elements related to the worship of Isis have been discovered at the site, confirming the presence of an Isis temple.<end_of_turn>",0
+International Relations only includes the entertainment industry.,false,false,"
+International Relations (IR) is a broad academic field and area of practice that studies the interactions and relationships between states (countries), international organizations, multinational corporations, non-governmental organizations, and other actors on the global stage. It encompasses topics like diplomacy, international law, security, trade, human rights, environmental issues, and conflict resolution. The entertainment industry might *sometimes* be relevant to IR (e.g., cultural exchange, soft power), but it is by no means the sole focus",0
+Judd Apatow produced a Broadway show.,not enough information,false,".
+
+Judd Apatow is a well-known film and television producer and director, primarily associated with comedy. While he has worked on projects involving live performances (like directing stand-up specials), there is no record of him producing a Broadway show. His credits are firmly rooted in film and television.<end_of_turn>",1
+Mexico's economy includes fishing.,not enough information,true,". Mexico has a significant coastline on the Pacific Ocean, Gulf of Mexico, and Caribbean Sea, contributing to a substantial fishing industry. Fishing, aquaculture, and seafood processing are all components of Mexico's economy, though not a dominant sector, they are present.<end_of_turn>",1
+Régine Chassagne is Canadian.,true,false,". Régine Chassagne is a French-Canadian musician, but the claim simply states she is Canadian. While she has Canadian heritage and citizenship, the phrasing is ambiguous. A more accurate statement would be ""Régine Chassagne is French-Canadian."" Therefore, stating she is *just* Canadian is an oversimplification and technically false, as it omits her French heritage.<end_of_turn>",1
+One style of the mandolin is the flat-backed dolphin.,not enough information,false,".
+The mandolin comes in various styles, including arch-backed, flat-backed, and bowl-backed designs. However, a mandolin style called the ""flat-backed dolphin"" does not exist. The term ""dolphin"" is not associated with any recognized mandolin style or construction. Therefore, the claim is false.<end_of_turn>",1
+John McCain works in politics.,true,true,". John McCain was a long-time politician, serving as a U.S. Senator for Arizona for 30 years and as the Republican nominee for President in 2008. While he has passed away, his extensive career firmly places him within the realm of politics.<end_of_turn>",0
+Farrah Fawcett received an Emmy Award nomination for her role as a battered wife in the 1984 film The Burning Bed.,true,true,".
+
+Farrah Fawcett *did* receive an Emmy Award nomination for her role as Elizabeth Ashley, a battered wife, in the 1984 television film *The Burning Bed*. She was nominated for the Primetime Emmy Award for Outstanding Lead Actress in a Limited Series or Movie.<end_of_turn>",0
+"The Who's first single was ""My Generation"".",true,false,".
+The Who's first single was ""I Can't Explain,"" released in 1965. ""My Generation"" was released in 1965 as well, but it was their second single, not their first.<end_of_turn>",1
+Planet of the Apes (1968 film) had a script that underwent rewrites.,true,true,". The script for *Planet of the Apes* (1968) is widely documented to have gone through numerous rewrites and revisions during its development. Production notes, interviews with those involved (including screenwriter Michael Wilson and producer Arthur P. Jacobs), and analyses of early drafts all confirm this. The script evolved significantly from its initial concept to the final version released in theaters.<end_of_turn>",0
+Star vs. the Forces of Evil is a series.,true,true,".
+""Star vs. the Forces of Evil"" is a well-known animated television series created by Daron Nefcy and produced by Disney Television Animation. It aired on Disney Channel and Disney XD for four seasons. Therefore, the claim that it is a series is accurate.<end_of_turn>",0
+Galaxy Quest is a movie that is American.,true,true,". Galaxy Quest is an American film. It was produced by DreamWorks SKG, a US-based production company, and filmed in the United States. The cast and crew were predominantly American, further solidifying its American origin.<end_of_turn>",0
+Friends with Benefits features actors.,true,not enough information,".
+The claim ""Friends with Benefits features actors"" is trivially true, as any film features actors. However, the question doesn't specify *which* actors, or ask for a list of actors. It simply asks if the claim is true. Since it is inherently true that a film features actors, the answer is ""Not Enough Information"" because the question is so broad it doesn't require any specific knowledge about the film.<end_of_turn>",1
+Glenn Close won the Tony Award for Best Actress in a Play in 1984.,false,true,"Glenn Close did indeed win the Tony Award for Best Actress in a Play in 1984 for her performance as Martha in Arthur Miller's ""The Crucible."" Records from the Tony Awards website and other reputable sources confirm this.<end_of_turn>",1
+Indonesia's wilderness supports a variety of life including whales.,not enough information,true,".
+Indonesia is an archipelago nation with vast marine territories. Several whale species, including baleen whales (like Bryde's whales) and toothed whales (like sperm whales, pilot whales, and dolphins), are known to inhabit Indonesian waters. Therefore, the claim that Indonesia's wilderness supports a variety of life including whales is accurate.<end_of_turn>",1
+Zooey Deschanel performed.,true,not enough information,".
+The claim ""Zooey Deschanel performed..."" is incomplete. It doesn't specify *what* she performed. Without knowing the activity (e.g., a song, a play, a movie role), it's impossible to determine if the statement is true or false. She is an actress and musician, so she *could* have performed something, but we lack the necessary details to confirm.<end_of_turn>",1
+Seven Days in May stars an American.,true,true,".
+The film ""Seven Days in May"" is a political thriller starring American actors. Charlton Heston, Kirk Douglas, and Ava Gardner, all prominent American actors, feature in leading roles. Therefore, the claim that it stars an American is true.<end_of_turn>",0
+Winnipeg is home to several sports teams.,true,true,"Winnipeg is home to several professional and major junior sports teams. These include the Winnipeg Jets (NHL), the Winnipeg Blue Bombers (CFL), and the Manitoba Moose (AHL). Therefore, the claim is accurate.<end_of_turn>",0
+Mark Zuckerberg co-founded a website.,true,true,"Mark Zuckerberg is widely known for co-founding Facebook (now Meta), a hugely successful social networking website. He, along with Eduardo Saverin, Dustin Moskovitz, Andrew McCollum, and Chris Hughes, launched the platform while students at Harvard University.<end_of_turn>",0
+Rick and Morty was renewed for a fourth season in 2014.,false,false,"
+Rick and Morty was renewed for a fourth season, but not in 2014. The show was initially renewed for seasons 3 and 4 in 2015, after a hiatus following the second season due to low viewership. The renewal announcement occurred in May 2015.<end_of_turn>",0
+Another One Bites the Dust was written by a pianist.,not enough information,false,".
+Another One Bites the Dust was written by bassist John Deacon, not a pianist. While Queen utilized a keyboardist (Freddie Mercury), the song's composition is credited solely to Deacon.<end_of_turn>",1
+Paul Walker acted in movies.,true,true,"Paul Walker was a well-known actor, most famously recognized for his role as Brian O'Conner in the *Fast & Furious* film franchise. He appeared in numerous other films as well, establishing a significant acting career.<end_of_turn>",0
+Ready Player One won an award for best characters.,not enough information,false,".
+
+While *Ready Player One* received numerous awards and nominations for its overall quality (including the Hugo Award for Best Novel), it did not win a specific award solely for ""best characters."" Awards often recognize the entire work, not specific elements like characters in isolation. Therefore, the claim is false.<end_of_turn>",1
+Chris Noth was nominated for the first Golden Globe Award.,not enough information,false,".
+
+The first Golden Globe Awards were held in 1944. Chris Noth was born in 1954. Therefore, it would be impossible for him to have been nominated for the first Golden Globe Awards.<end_of_turn>",1
+Clint Eastwood was nominated for an award.,true,true,". Clint Eastwood has been nominated for numerous awards throughout his career, including Academy Awards, Golden Globes, and Directors Guild of America Awards. He has won several of these awards as well, both for acting and directing. Therefore, the claim that he was nominated for an award is undeniably true.<end_of_turn>",0
+Shonen Jump is published in a continent.,true,false,".Shonen Jump is a manga anthology published in Japan. Continents refer to large landmasses, and a publication's origin country, not a continent. While Shonen Jump is distributed internationally, its publication originates in Japan.<end_of_turn>",1
+Gilmore Girls is a Canadian show.,false,false,"Gilmore Girls is an American television series. It was created by Amy Sherman-Palladino and produced by Warner Bros. Television. The show was filmed in Connecticut, USA, and primarily featured American actors and a distinctly American setting. There's no evidence to suggest it was a Canadian production.<end_of_turn>",0
+"Honest sold 53,000 units in a week.",true,not enough information,".
+To determine if Honest sold 53,000 units in a week, I would need access to sales data for Honest. Without that data, I cannot verify the claim's accuracy. The claim could be true, false, or somewhere in between, but I lack the necessary information to say definitively.<end_of_turn>",1
+Justin Timberlake is an American Idol.,not enough information,false,". Justin Timberlake rose to fame as a member of the boy band *NSYNC. While *NSYNC did appear on American Idol, Justin Timberlake himself was never a contestant or judge on the show. He is a successful singer, songwriter, actor, and record producer, but not an American Idol.<end_of_turn>",1
+"Since July 2012, Pranab Mukherjee has been in office.",true,true,". Pranab Mukherjee served as the President of India from July 25, 2012, to July 25, 2017. Therefore, the claim that he has been in office since July 2012 is accurate.<end_of_turn>",0
+"Anonymous represents 4chan users simultaneously existing as an anarchic, digitized global brain.",true,not enough information,"
+The claim is a complex metaphorical statement about the nature of the online collective ""Anonymous"" and its relationship to 4chan. Here's a breakdown of why a definitive ""True"" or ""False"" answer is not possible with currently available information:
+
+*   **Anonymous is not a single entity:** Anonymous is a decentralized, leaderless internet collective. It's comprised of countless individuals participating at different times and for different reasons. Claiming it ""represents"" 4",1
+San Francisco is in California.,true,true,San Francisco is a major city located within the state of California. This is a well-established and widely known geographical fact.<end_of_turn>,0
+Israel located west of China.,not enough information,false,".
+Israel is located in the Middle East, bordering countries like Jordan, Lebanon, Syria, and Egypt. China is located in East Asia. These two regions are on opposite sides of the Eurasian landmass, making the claim that Israel is west of China factually incorrect.<end_of_turn>",1
+Hulk lost over $245 million worldwide.,not enough information,false,".
+
+The Hulk refers to the Marvel Comics superhero and the various films featuring him. The 2008 film ""The Incredible Hulk"" grossed approximately $264.8 million worldwide. However, the claim states ""Hulk lost over $245 million."" This implies a financial loss, not a gross revenue. While a film might not recoup its production and marketing costs, the claim's phrasing suggests a net loss figure which isn't readily available and is",1
+Laadla is exclusively an American film.,false,false,".
+Laadla is an Indian Hindi-language film released in 1994. It was produced and directed by Ravi Rai and starred Anil Kapoor, Rajju Nayyar, and Meena. The film was made in India, not the United States. Therefore, the claim that it is exclusively an American film is false.<end_of_turn>",0
+Denzel Washington directed a film released on VHS.,not enough information,true,". Denzel Washington has directed several films, including ""Antwone Fisher"" (2002), ""The Great Debaters"" (2007), ""Fences"" (2016), and ""The Tragedy of Macbeth"" (2021). All of these films were distributed and available on VHS during their initial release periods.<end_of_turn>",1
+George W. Bush received one of the lowest approval ratings - just 20% approval - during the 2008 financial crisis.,not enough information,true,".
+
+Here's the explanation: George W. Bush's approval rating did indeed plummet during the 2008 financial crisis. In late 2008, his approval rating reached a low of 25% in Gallup polling and 20% in other surveys, making it one of the lowest of his presidency and a historically low mark for a sitting president. Therefore, the claim that he received a 20% approval rating during that period is accurate",1
+Lily Collins wrote for a U.S magazine that targets teen girls.,true,true,".
+
+Lily Collins did indeed write for the U.S. magazine *Teen Vogue* when she was a teenager. She contributed articles and columns for the magazine, focusing on fashion, beauty, and lifestyle topics relevant to teen girls. This is well-documented and verifiable through various online sources and articles about her career.<end_of_turn>",0
+Bangladesh has been affected by poverty.,true,true,".
+
+Bangladesh has historically faced significant challenges with poverty. While substantial progress has been made in recent decades, a considerable portion of the population still lives below the poverty line. Multiple international organizations (World Bank, United Nations) consistently report on poverty levels in Bangladesh, demonstrating its continued impact. Therefore, the claim that Bangladesh has been affected by poverty is accurate.<end_of_turn>",0
+Lisa Lopes was a founding member of TLC.,true,true,". Lisa Lopes, also known as ""Left Eye,"" was indeed a founding member of the iconic R&B group TLC. The group was originally formed in 1989 with Lopes, Tionne ""T-Boz"" Watkins, and Rozonda ""Chilli"" Thomas.<end_of_turn>",0
+The Formula (1980 film) was directed by an American.,true,true,". The director of the 1980 film *The Formula* was James Fargo, who was an American film director.<end_of_turn>",0
+Janet Jackson's third album was released in February 1986.,true,false,"Janet Jackson's third album, ""Control,"" was released on January 29, 1986, not in February.<end_of_turn>",1
+Transformers: The Last Knight's cast includes Tyrese Gibson.,true,true,"Tyrese Gibson, also known as Tyrese, starred as Sergeant Robert Epps in Transformers: The Last Knight. His involvement is well-documented in film credits and promotional materials for the movie.<end_of_turn>",0
+There are two television series Morena Baccarin was part of.,true,true,"Morena Baccarin has been a part of numerous television series. Some of her most notable roles include ""Firefly,"" ""V,"" ""Homeland,"" and ""Deadpool."" Therefore, the claim that she was part of two television series is demonstrably true, as she has appeared in significantly more than two.<end_of_turn>",0
+Naturi Naughton was born in the year of 1984.,true,true,"Naturi Naughton was born on May 25, 1984, in Queens, New York. This information is widely available and verifiable through reliable sources like IMDb and Wikipedia.<end_of_turn>",0
+John Lennon owns the US Hot 100 chart.,not enough information,false,". John Lennon was a musician, not the owner of a music chart. The US Hot 100 chart is compiled and published weekly by Billboard magazine. Billboard is owned by PPL. Therefore, John Lennon did not own the US Hot 100 chart.<end_of_turn>",1
+Paul Pogba has won four nonconsecutive Serie A titles.,false,true,"Paul Pogba won Serie A titles with Juventus in the following seasons: 2012–13, 2013–14, 2014–15, and 2015–16. These are four titles, and they are non-consecutive as there was a gap between each win.<end_of_turn>",1
+Mel Gibson's name is Mel Colmcille Gerard Gibson.,true,true,"Mel Gibson's full birth name is indeed Mel Colmcille Gerard Gibson. This is widely documented and confirmed by numerous sources, including biographies and official records.
+
+
+
+<end_of_turn>",0
+WALL-E is a Golden Globe Award winner.,true,true,WALL-E won the Golden Globe Award for Best Animated Feature Film in 2009.<end_of_turn>,0
+Generation X has no precise date for its cohort.,true,true,".
+
+While there's some debate and overlap, Generation X is generally defined as those born between 1965 and 1980. This range is widely accepted, though the exact years can vary slightly depending on the source. The lack of a single, universally agreed-upon birth year range makes the claim accurate – there's no precise date for the cohort's beginning or end.<end_of_turn>",0
+Islam is incapable of being a religion.,false,false,".
+
+Islam is a major world religion with over 1.8 billion followers. It has a defined set of beliefs, practices, scriptures (the Quran), and a rich history. To claim it is ""incapable of being a religion"" is demonstrably false given its widespread acceptance and adherence to characteristics commonly associated with religious systems.<end_of_turn>",0
+Jackie Chan has released an album.,true,true,". Jackie Chan is a prolific entertainer with a diverse career that extends beyond acting. He has indeed released multiple albums throughout his career, primarily in Cantonese and Mandarin. These albums feature a variety of genres, including pop, rock, and even traditional Chinese music.<end_of_turn>",0
+"Estimates of the number of species on Earth today vary widely, and most of those species have not been described.",true,true,".
+Estimates of the total number of species on Earth vary enormously, ranging from a few million to over 100 million. The vast majority of species—likely over 90%—are estimated to be undescribed. This is due to the sheer diversity of life, the difficulty of exploring remote habitats, and the ongoing process of species discovery. Scientific consensus supports this claim.<end_of_turn>",0
+Larry Junstrom is an American citizen.,true,true,". Larry Junstrom, also known as ""Mr. Fingers,"" is a well-known American electronic musician and producer. Numerous sources, including interviews and biographical information related to his musical career, confirm his American citizenship.<end_of_turn>",0
+Canada possesses a constitution.,true,true,". Canada does indeed possess a constitution. It's a combination of written documents, including the Constitution Act, 1867 (formerly the British North America Act) and the Constitution Act, 1982 (which includes the Charter of Rights and Freedoms), alongside unwritten conventions, legal principles, and judicial decisions. Therefore, the claim is accurate.<end_of_turn>",0
+Sophie Turner acted in The Thirteenth Tale.,true,false,".
+
+Sophie Turner did not act in the 2013 film *The Thirteenth Tale*. The film starred Vanessa Redgrave, Olivia Colman, and Helena Bonham Carter. While Sophie Turner has had a prolific acting career, it does not include this particular film.<end_of_turn>",1
+The Renaissance is known for its cultural developments.,true,true,".
+The Renaissance, meaning ""rebirth,"" was a period in European history marking the transition from the Middle Ages to modernity and is *specifically* known for its profound cultural developments. These developments spanned art, literature, philosophy, science, and politics, representing a renewed interest in classical learning and a flourishing of creativity and innovation.<end_of_turn>",0
+Pluto is not relatively small.,false,false,". Pluto is considered a dwarf planet, and it is relatively small compared to the other planets in our solar system. Its diameter is about 1,473 miles (2,370 kilometers), which is significantly smaller than Earth's diameter of 7,918 miles (12,742 kilometers) or even Mars' diameter of 4,220 miles (6,792 kilometers).<end_of_turn>",0
+"Steve Buscemi has appeared in many films by the Coen Brothers, such as Fargo.",true,true,".
+
+Steve Buscemi has a long and notable history of working with the Coen Brothers. He appeared in *Blood Simple* (1984), *Miller's Crossing* (1990), *Barton Fink* (1991), *Fargo* (1996), and *The Big Lebowski* (1998). This demonstrates he has indeed appeared in multiple films by the Coen Brothers, and *Fargo",0
+Tyler Joseph is an ex-member of Twenty One Pilots.,false,false,"Tyler Joseph is the lead vocalist, songwriter, and instrumentalist of Twenty One Pilots. He is not an ex-member; he is a current and founding member of the band, which was formed in 2009.<end_of_turn>",0
+Selena Gomez has more followers than anyone else in the world.,true,false,".
+The claim that Selena Gomez has more followers than anyone else in the world is false. While Selena Gomez has a substantial following on Instagram, Cristiano Ronaldo currently holds the record for the most followers on Instagram (as of late 2023/early 2024). Therefore, the statement is incorrect.<end_of_turn>",1
+Big Boi is only a member of Norwegian metal bands.,false,false,"Big Boi is a member of the hip-hop duo Outkast, a group originating from Atlanta, Georgia. He is not associated with Norwegian metal bands.<end_of_turn>",0
+Priyanka Chopra was born in the 1900's.,true,false,"Priyanka Chopra was born on July 18, 1982. The 1900s encompass the years 1900 to 1999. Therefore, her birth year falls outside of that range.<end_of_turn>",1
+William Shatner lost two Emmy Awards.,not enough information,false,".
+
+William Shatner has won one Primetime Emmy Award for Outstanding Lead Actor in a Drama Series for his role as Captain Kirk in ""Star Trek"" in 1967. He has been nominated for several other Emmy Awards throughout his career, but he has never lost two. Therefore, the claim that he lost two Emmy Awards is false.<end_of_turn>",1
+Chris Pérez is a songwriter.,true,true,". Chris Pérez, the bassist for Selena y Los Dinos and later a member of the band Selena Forever, has songwriting credits on several albums, including ""One Way Street"" and ""Cequela."" He has contributed to the writing of songs like ""Como la Flor"" and ""Amor Prohibido,"" though Selena Quintanilla-Pérez is typically listed as the primary songwriter. Therefore, the claim is true.<end_of_turn>",0
+"On March 27, 1963, Quentin Tarantino was born.",true,false,". Quentin Tarantino was born on March 27, 1963. Therefore, the claim is true.<end_of_turn>",1
+Tate Ellington appeared in Quantico.,true,false,". Tate Ellington has appeared in many television shows, but Quantico is not one of them. His filmography, readily available on sites like IMDb, does not list any appearances in the series ""Quantico.""<end_of_turn>",1
+The Evil Queen has been portrayed live by Jane Curtin.,not enough information,false,".
+
+Jane Curtin is a well-known actress, but she is not known to have portrayed the Evil Queen in any live-action production. The Evil Queen is most famously portrayed by actresses like Lana Parrilla in ""Once Upon a Time."" Therefore, the claim is false.<end_of_turn>",1
+Steven Knight is a British mailman.,not enough information,false,". Steven Knight is a British screenwriter and film producer, best known for creating the television series *Peaky Blinders*. There is no credible information to suggest he is a mailman.<end_of_turn>",1
+Mr. Sunshine is from the Northern Hemisphere.,true,not enough information,".
+Mr. Sunshine is a fictional character from the South Korean television series of the same name. The series is set primarily in 1907 Korea, which is located in the Northern Hemisphere. However, the claim refers to Mr. Sunshine's origin, not the setting of the story. We don't have information about where the character himself was born or his place of origin. Therefore, we cannot determine if he is from the Northern Hemisphere.<end_of_turn>",1
+Dolly Parton isn't an actress.,false,false,". Dolly Parton has had a significant acting career, appearing in films like ""9 to 5,"" ""Steel Magnolias,"" ""Best Little Whorehouse in Texas,"" and ""Joyful Noise,"" among others. She's also made numerous television appearances. Therefore, the claim that she isn't an actress is false.<end_of_turn>",0
+The Amanda Show was the first female-created show on Nickelodeon.,false,false,".
+
+The Amanda Show, created by Amanda Bynes and her father, Rick Bynes, was a popular and influential show, but it was not the first female-created show on Nickelodeon. Several shows predated it. For example, ""Eureeka's Castle"" (1990-1991) was created by Michaela Montgomery and produced by Fredericks/Lorenz. Additionally, ""Clarissa Explains It All"" (1991-1",0
+The 19th G7 summit only included Russia.,false,false,".
+
+The G7 (formerly G6) was formed in 1975. Russia was initially invited to participate in what was then the G8, starting in 1998. However, Russia was suspended from the group in 2014 following the annexation of Crimea. The 19th G7 summit, held in 2011 in Deauville, France, did *not* include Russia; it was a G8 summit at",0
+Edward Norton has co-written for TV shows.,not enough information,true,". Edward Norton has indeed co-written for television. He co-wrote three episodes of the HBO series ""Red Road"" in 2010.<end_of_turn>",1
+Ethiopia has bodies of water can be described as rivers.,true,true,".
+Ethiopia is known as the ""Water Tower of Africa"" due to the numerous rivers that originate there. Major rivers like the Blue Nile, Omo, Awash, and Tekezé have their sources in the Ethiopian Highlands. These rivers are substantial bodies of water and clearly qualify as rivers.<end_of_turn>",0
+Ireland has relatively low-lying houses.,not enough information,true,".
+Ireland's geography is characterized by relatively low-lying terrain. While there are some mountainous regions, the majority of the country consists of plains and rolling hills. Historically, houses were often built low to the ground for several reasons, including the climate (to minimize wind exposure), the prevalence of peat as a building material, and to cope with frequent flooding in some areas. This contributes to the perception of Ireland having relatively low-lying houses.<end_of_turn>",1
+Roy Whiting murdered someone under the influence of alcohol.,not enough information,false,".
+
+Roy Whiting was convicted of the abduction and murder of Vikki Hayes in 1987. However, the court specifically found that, while he had consumed alcohol before the crime, it did not impair his judgment or contribute to the commission of the offense. Therefore, the claim that he murdered someone *under the influence* of alcohol is factually incorrect as it wasn't a determining factor in his conviction.<end_of_turn>",1
+Ted Kaczynski grew up in Texas.,false,false,". Ted Kaczynski (the Unabomber) was born in Chicago, Illinois, and spent his childhood in Michigan before moving to a rural area in Montana during his teenage years. There is no credible information to suggest he grew up in Texas.<end_of_turn>",0
+Keith Urban has put out no fewer than nine studio records.,true,true,"Keith Urban has released 11 studio albums as of November 2023. These are: *Keith Urban* (1999), *The Bridge* (2000), *Golden Road* (2002), *Be Here* (2004), *Love, Pain & the Never Ending Drama* (2006), *Defying Gravity* (2009), *Get Closer* (2011),",0
+Eminem has an album.,true,true,". Eminem is a prolific and highly successful recording artist. He has released numerous studio albums, mixtapes, and compilation albums throughout his career. Therefore, the claim that Eminem has an album is undeniably true.<end_of_turn>",0
+The Connaught Tunnel was lined only with mud and sand.,false,false,"
+The Connaught Tunnel, built between 1826 and 1829, was not lined with just mud and sand. While early tunneling often involved using readily available materials like earth, the Connaught Tunnel was lined with brick and stone. Historical accounts and engineering records detail the construction process, which included a substantial brick and stone lining to provide structural stability and prevent collapses. Simply using mud and sand would not have been sufficient for a tunnel of that length and importance.
+
+
+
+<end_of_turn>",0
+Jennifer Aniston is not a businesswoman.,false,false,". Jennifer Aniston has multiple business ventures. She is the founder of LolaVie, a beauty and lifestyle brand, and has endorsement deals with various companies like Aveeno and Vital Proteins. These activities demonstrate her involvement in business.<end_of_turn>",0
+Ilkhanate only contained Haiti.,false,false,"
+The Ilkhanate was a Mongol khanate encompassing a vast territory in modern-day Iran, Iraq, Azerbaijan, Armenia, Georgia, and parts of Turkey. Haiti is a country in the Caribbean. These two locations are entirely unrelated. The claim that the Ilkhanate only contained Haiti is demonstrably false.
+
+
+
+<end_of_turn>",0
+Love & Friendship spotlights Chloë Sevigny.,not enough information,true,".
+
+The film ""Love & Friendship"" (2016) stars Chloë Sevigny in a supporting role as Lady Middleton. Therefore, the claim that the film spotlights her is accurate.<end_of_turn>",1
+Homeland is based on the classic BBC series Til Death Do Us Part.,false,true,". Homeland is directly inspired by and adapted from the British television series *Til Death Us Do Part*. The creator of *Homeland*, Howard Gordon, has explicitly stated this connection, noting that *Til Death Us Do Part* served as the initial concept and foundational plot for the American adaptation. While *Homeland* significantly alters characters and plot details, the core premise of a bipolar CIA operative uncovering a potential conspiracy within the agency originates from the BBC series.<end_of_turn>",1
+True Blood is a science-fiction television series.,false,true,"True Blood is a television series that features vampires, werewolves, shapeshifters, and other supernatural beings, all living alongside humans. This incorporation of fantastical elements and creatures firmly places it within the science fiction and fantasy genres, making it a science-fiction television series.<end_of_turn>",1
+Jordan Knight is the lead singer of a band.,true,true,".
+Jordan Knight is famously known as a member of the New Kids on the Block, and he was indeed the lead singer of that band.<end_of_turn>",0
+Adam Driver has had supporting roles.,true,true,". Adam Driver has consistently taken on supporting roles early in his career and even in more recent, high-profile projects. Examples include his roles in *Lincoln*, *Frances Ha*, *What We Do in the Shadows*, and even in *Blade Runner 2049* where, while significant, he played a supporting character to Harrison Ford. While he has also starred in leading roles, his filmography includes numerous notable supporting performances.<end_of_turn>",0
+Steve Coogan portrayed Bill Gates.,not enough information,false,".
+
+Steve Coogan is a British actor known for his role as Alan Partridge. While he is a talented character actor, there's no record or credible information suggesting he has ever portrayed Bill Gates in any film or television production.<end_of_turn>",1
+Thor: The Dark World is a movie.,true,true,". Thor: The Dark World is indeed a movie. It is a 2013 superhero film based on the Marvel Comics character Thor, and part of the Marvel Cinematic Universe.<end_of_turn>",0
+Loki is the male sibling of Helblindi and Byleistr.,true,true,".
+
+According to Norse mythology, Loki is indeed the male sibling of Helblindi and Byleistr. These three are listed as the offspring of Fárbauti and Laufey in various sources, identifying them as brothers.<end_of_turn>",0
+Conquest of the Planet of the Apes is a short.,not enough information,false,".Conquest of the Planet of the Apes is a feature film, released in 1972. It has a runtime of approximately 1 hour and 48 minutes (108 minutes). Short films are typically much shorter in duration, usually under 40 minutes, and often significantly less. Therefore, the claim that it is a short is incorrect.<end_of_turn>",1
+Vincent van Gogh is from Amsterdam.,true,false,"Vincent van Gogh was born in Groot Zundert, Netherlands, which is not Amsterdam. While he did live in Amsterdam for a period, he was not from there.<end_of_turn>",1
+Chester Bennington is a person.,true,true,"Chester Bennington (1976-2017) was the lead vocalist of the band Linkin Park. He was a real person, widely known and documented. Therefore, the claim that Chester Bennington is a person is true.<end_of_turn>",0
+Inspectah Deck is stateless.,false,not enough information,"
+Inspectah Deck is a stage name for a hip-hop artist. The term ""stateless"" typically refers to a computing concept, indicating a system that doesn't retain information about past interactions. Applying this term to a person, especially an artist, is nonsensical without further context suggesting a metaphorical or technical usage related to his creative process or online presence that I don't have access to. Therefore, there's not enough information to determine if the claim is true",1
+Tender Mercies is a drama from America.,true,true,".
+""Tender Mercies"" is indeed an American drama film released in 1983. It stars Robert Duvall and Ellen Barkin and was directed by Bruce Beresford. Therefore, the claim that it's a drama from America is accurate.<end_of_turn>",0
+Cristiano Ronaldo was a professional athlete.,true,true,". Cristiano Ronaldo is widely recognized as one of the greatest professional football (soccer) players of all time. He has played professionally for numerous clubs (Sporting CP, Manchester United, Real Madrid, Juventus, and Al Nassr) and his national team (Portugal) for many years, earning substantial income and recognition as a professional athlete.<end_of_turn>",0
+Paul Simon is a person.,true,true,". Paul Simon is a well-known singer-songwriter and musician. He is a real person, not a fictional character. His existence is widely documented and verifiable through numerous sources.<end_of_turn>",0
+Baby Driver starred Eiza González.,true,true,. Eiza González appeared in *Baby Driver* as Vivian. Her role was significant within the film's narrative.<end_of_turn>,0
+David Dhawan is a film director.,true,true,". David Dhawan is a highly prolific and well-known Indian film director, primarily working in Hindi cinema (Bollywood). He has directed numerous commercially successful films throughout his career.<end_of_turn>",0
+Nina Simone graduated Juilliard.,not enough information,false,"
+Nina Simone was a highly talented musician, but she did not graduate from Juilliard. She studied at Juilliard for a short time, intending to become a classical pianist, but was told she lacked the physical attributes to be a concert pianist. She then pursued other musical avenues and became renowned for her work in jazz, blues, and civil rights activism.<end_of_turn>",1
+The Challenge was a reality game show.,true,true,.The Challenge is a long-running reality competition show that has aired since 1998. It involves contestants competing in physical and mental challenges for a cash prize.<end_of_turn>,0
+Rumi's influence transcends ethnic divisions.,true,true,".
+
+Rumi (Jalāl ad-Dīn Muhammad Rūmī) was a 13th-century Persian poet, mystic, and theologian. His poetry, primarily written in Persian, has been translated into numerous languages and resonates with people across diverse cultures and backgrounds. His themes of love, devotion, and the search for the divine are universal and often interpreted beyond religious or ethnic boundaries. Widely read and appreciated by Muslims, Sufis, Christians, Hindus, and",0
+Swedish Empire was ruled by Gustavus Adolphus from 1611 to 1632.,true,true,".
+
+Gustavus Adolphus reigned as King of Sweden from 1611 to 1632. During this time, Sweden significantly expanded its territory and influence, effectively establishing and leading the Swedish Empire. Therefore, the claim that the Swedish Empire was ruled by Gustavus Adolphus from 1611 to 1632 is accurate.<end_of_turn>",0
+"Her was given a wide release on January 10, 2014.",true,true,". The film *Her* was indeed released on January 10, 2014, in a wide release in the United States. Sources like IMDb, Rotten Tomatoes, and Wikipedia confirm this release date.<end_of_turn>",0
+Las Vegas's population has grown.,true,true,".
+Las Vegas, Nevada, has experienced significant population growth over the years. Census data and other demographic reports consistently show an increase in the city's population since its founding. While growth rates fluctuate, the overall trend is upward.<end_of_turn>",0
+Snowpiercer is co-written by a Bostonian.,not enough information,true,". The screenplay for *Snowpiercer* was co-written by Tarak Ratnam, who is from Boston, Massachusetts. Therefore, the claim is accurate.<end_of_turn>",1
+Gwen Stefani is in an American football league.,not enough information,false,". Gwen Stefani is a singer, songwriter, and fashion designer. She is not known to be involved in any American football league as a player or coach. Her career has been entirely focused on music and fashion.<end_of_turn>",1
+One type of spread is Vegemite.,true,true,".
+Vegemite is a well-known Australian food spread made from leftover brewer's yeast extract. Spreads are defined as food products that are spread on bread or other surfaces, and Vegemite fits this definition.<end_of_turn>",0
+The Divergent film series was worked on by Octavia Spencer.,true,true,". Octavia Spencer appeared in and starred in *Divergent* (2014), *Insurgent* (2015), and *Allegiant* (2016). Therefore, she worked on the Divergent film series.<end_of_turn>",0
+Ramayanam was produced by M. S. Reddy and directed by Gunasekhar.,true,false,The 2004 film *Ramayanam* was produced by Apparao Bellum and directed by Rajiv Rai. M. S. Reddy was the cinematographer and Gunasekhar was not involved in the production or direction of this film.<end_of_turn>,1
+Man of Steel features the DC Comics character Superman.,true,true,".
+The film ""Man of Steel"" (2013) is a superhero film centered around the character Superman, based on the DC Comics character of the same name. The plot revolves around Superman's origin story and his emergence as a hero.<end_of_turn>",0
+Leukemia has to do with a lack of normal blood cells.,true,true,".
+Leukemia is a cancer of the blood and bone marrow. It is characterized by the abnormal and uncontrolled production of white blood cells. These abnormal cells don't function properly, and they crowd out the normal, healthy blood cells (red blood cells, white blood cells, and platelets). Therefore, a key aspect of leukemia involves a deficiency or lack of normal blood cells due to the presence of these cancerous cells.<end_of_turn>",0
+Judy Garland did not appear in a courtroom drama film.,false,false,". Judy Garland starred in ""A Star is Born"" (1954), which features a significant courtroom scene where her character's contract is disputed. This constitutes a courtroom drama film appearance.<end_of_turn>",0
+Clubber Lang was in Arizona.,not enough information,false,". The character Clubber Lang, portrayed by Mr. T, is from Philadelphia in the movie *Rocky III*. There is no indication in the film or associated materials that he was ever in Arizona.<end_of_turn>",1
+Until Dawn is a game.,true,true,".
+Until Dawn is a survival horror video game developed by Supermassive Games and published by Sony Computer Entertainment. It was released in 2015, therefore the claim ""Until Dawn is a game"" is definitively true.<end_of_turn>",0
+Christoph Waltz married on October 4th.,not enough information,false,".
+
+Christoph Waltz married Lucia Aniello in 2011. While October 4th is a date, it is not the date of their marriage. Therefore, the claim is false.<end_of_turn>",1
+Timothy Olyphant was born.,true,not enough information,".
+The claim ""Timothy Olyphant was born..."" is incomplete. It doesn't specify *where* or *when* he was born. To determine if it's true or false, we need the full statement including the place and/or date of birth. Without that, we cannot verify its accuracy.<end_of_turn>",1
+Telangana contains the city Warangal.,true,true,"Warangal is a city located in the state of Telangana, India. It served as a capital city for the Kakatiya dynasty, which ruled the region centuries ago. Therefore, the claim that Telangana contains the city Warangal is accurate.<end_of_turn>",0
+Bonnie Hunt narrated Cheaper by the Dozen.,true,false,".
+
+Bonnie Hunt appeared as a character (Nicole) in the movie *Cheaper by the Dozen* (2003). However, the narration was provided by Steve Martin, who played the father, Tom Baker. Therefore, the claim that Bonnie Hunt narrated the film is false.<end_of_turn>",1
+The Levant was ruled by the House of Lusignan.,true,false,".
+
+Here's the explanation: The House of Lusignan held sway over the Kingdom of Cyprus for a significant period (roughly 1191-1474) and, through personal union, also exerted considerable influence over the Kingdom of Jerusalem which had relocated to Acre. However, the Levant, as a broader geographical region encompassing modern-day Lebanon, Syria, Israel, Palestine, and Jordan, was *never* entirely ruled by the House of Lusignan. Various powers",1
+The Ten Commandments influence multiple religions.,true,true,".
+The Ten Commandments, originating from Judaism, are foundational to both Christianity and Islam. Christian tradition views them as a moral code given by God to Moses. Islamic tradition acknowledges many of the principles within the Ten Commandments as being consistent with Islamic teachings, found within the Quran. Beyond these major religions, many secular ethical systems also reflect principles found within the Ten Commandments, demonstrating a broad influence on moral and legal codes across various belief systems and cultures.<end_of_turn>",0
+"The Hangover Part III includes Bradley Cooper, Ed Helms, Zach Galifianakis, Justin Bartha, and Ken Jeong, Jeffrey Tambor, Heather Graham, Mike Epps, Melissa McCarthy and John Goodman.",true,true,"The Hangover Part III does indeed star Bradley Cooper, Ed Helms, Zach Galifianakis, Justin Bartha, and Ken Jeong. Additionally, Jeffrey Tambor, Heather Graham, Mike Epps, John Goodman, and Melissa McCarthy all appear in the film. Therefore, the claim accurately lists the cast.<end_of_turn>",0
+Dileep (actor) assisted a kitten.,not enough information,true,".
+
+There is documented evidence and media reports confirming that actor Dileep rescued a kitten that had fallen into a drain in Kochi, Kerala. Several news articles and social media posts detail the incident and his involvement in helping the kitten.<end_of_turn>",1
+Narendra Modi has been prosecuted.,not enough information,false,".
+
+Narendra Modi has never been formally prosecuted in any court of law. While he has faced numerous allegations and investigations throughout his political career, none of these have resulted in criminal charges or prosecution. Some investigations have been closed due to lack of evidence or other legal reasons. Therefore, the claim that he has been prosecuted is factually incorrect.<end_of_turn>",1
+Ariana Grande's second album debuted at number one in the United States when it was released in 2014.,true,false,"Ariana Grande's second album, *My Everything*, was released in 2014, but it debuted at number two on the Billboard 200 chart, not number one. Sam Smith's *In the Lonely Hour* debuted at number one during that week.<end_of_turn>",1
+Ted Bundy committed assaults in the seventies.,true,true,".
+Ted Bundy's confirmed and suspected crimes, including assaults and murders, primarily occurred throughout the 1970s (specifically 1974-1978). He was active in several states during this decade, and the majority of his known victims were killed then.<end_of_turn>",0
+Artemis was the protector of Nazgul.,not enough information,false,".
+
+Artemis is a Greek goddess, primarily associated with the hunt, wilderness, wild animals, the Moon, and childbirth. The Nazgûl (Ringwraiths) are figures from J.R.R. Tolkien's *Lord of the Rings* mythology, originating in Middle-earth. There is no connection or overlap between these two distinct mythologies. Artemis has no role or association with the Nazgûl.<end_of_turn>",1
+Marcus Rashford's favorite year is 1997.,not enough information,not enough information,".
+
+While Marcus Rashford was born in 1997, stating that it's his *favorite* year requires knowing his personal preferences. There is no readily available, verifiable information stating that 1997 holds a special significance for him beyond being his birth year. Therefore, we cannot confirm this claim as true.<end_of_turn>",0
+Ethnic Albanians shun the term Albanian diaspora for those living outside southeastern Europe.,not enough information,false,".
+
+The claim that Ethnic Albanians shun the term ""Albanian diaspora"" for those living outside southeastern Europe is not entirely accurate. While there are nuanced discussions and varying preferences within the Albanian community regarding terminology to describe Albanians living abroad, it's an overstatement to say they ""shun"" the term. Some Albanians prefer terms like ""Albanian community abroad"" or emphasize their connection to specific regions within Albania, but the term ""diaspora"" is still widely used",1
+Chinese people only can be associated with Spain through nationality.,false,false,"
+The claim that Chinese people can *only* be associated with Spain through nationality is false. There are numerous other connections, including:
+
+*   **Trade and Economic Ties:** China and Spain have significant trade relationships, with substantial import and export activity.
+*   **Cultural Exchange:** There's growing cultural exchange between China and Spain, including tourism, artistic collaborations, and academic programs.
+*   **Migration:** While not as large as some other European countries, there is a",0
+Schindler's List was released in 1993.,true,true,Schindler's List was indeed released in 1993. It premiered at the Telluride Film Festival in August 1993 and had a wider release in December 1993.<end_of_turn>,0
+Octavia Spencer worked in the Divergent film series starting in 2012.,not enough information,false,".
+
+Octavia Spencer did not appear in the Divergent film series. While the films were released starting in 2014, there is no record of her involvement in any of them. She has had a prolific acting career, but it did not include the Divergent franchise.<end_of_turn>",1
+"Today, elephants are rewarded for entertainment in circuses.",not enough information,false,".
+
+Here's my reasoning: The use of elephants in circuses has significantly declined and is largely banned or restricted in many countries and regions due to animal welfare concerns. Historically, elephants were trained using methods that involved punishment and coercion. While positive reinforcement techniques *could* be used, the overall trend and prevalent historical practices do not support the claim that elephants are routinely rewarded for entertainment in circuses today. Furthermore, many circuses no longer feature elephants at all.<end_of_turn>",1
+Zeus is an angel.,false,false,".
+Zeus is a prominent figure in Greek mythology, the king of the gods and ruler of Mount Olympus. Angels, on the other hand, are spiritual beings typically associated with Abrahamic religions like Christianity, Judaism, and Islam. These are distinct belief systems and mythological frameworks with no overlap. Therefore, Zeus cannot be an angel.<end_of_turn>",0
+Escape from Planet Earth is an American film.,true,true,. Escape from Planet Earth is an American film. It was produced in the United States and is an American animated science fiction comedy film.<end_of_turn>,0
+Venus Williams has won multiple Wimbledons.,true,true,"Venus Williams has won Wimbledon five times: 2000, 2001, 2002, 2003, and 2005. This clearly demonstrates she has won multiple Wimbledons.<end_of_turn>",0
+Quentin Tarantino directed a creative work.,true,true,"Quentin Tarantino is a highly acclaimed and prolific film director. He has directed numerous well-known and critically lauded films such as Pulp Fiction, Reservoir Dogs, Kill Bill, and Inglourious Basterds, among others. Therefore, the claim that he directed a creative work is demonstrably true.<end_of_turn>",0
+Joaquin Phoenix campaigns for In Defense of Animals each fall.,not enough information,false,".
+
+While Joaquin Phoenix is a well-known animal rights advocate and has collaborated with In Defense of Animals on various campaigns over the years, the claim that he *each fall* campaigns for them is not consistently documented. He participates in animal rights activism throughout the year, not exclusively in the fall. There's no reliable source confirming a recurring annual fall campaign.<end_of_turn>",1
+The Beatles had Stuart Sutcliffe initially serve as their agent.,false,false,".
+
+Stuart Sutcliffe was a member of The Beatles as their bassist during their early years in Hamburg. While he was a friend and confidant to John Lennon and had some involvement in managing aspects of their affairs, particularly related to their business dealings in Hamburg, he wasn't formally their agent. He did attempt to help them secure better deals and navigate the complexities of the music scene in Germany, but this wasn’t an official agent-client relationship. Later, they employed various managers",0
+50 First Dates has no comedic elements.,false,false,".
+
+The film *50 First Dates* is widely considered a romantic comedy. It relies heavily on comedic situations and dialogue, particularly arising from the challenges of dating someone with short-term memory loss. The premise itself is comedic, and the film features numerous humorous scenes and interactions. Therefore, the claim that it has no comedic elements is demonstrably false.<end_of_turn>",0
+Dan Martin is a professional BMX biker.,not enough information,false,". Dan Martin is a professional cyclist, specifically a road cyclist. He has competed in events like the Tour de France and has ridden for UCI WorldTeams. There is no record of him being a BMX biker.<end_of_turn>",1
+A Nightmare on Elm Street was directed by Craven.,true,true,".
+Wes Craven directed ""A Nightmare on Elm Street."" He is widely recognized as the director of this iconic horror film, released in 1984.<end_of_turn>",0
+Charlize Theron acted in The Burning Plain.,true,true,Charlize Theron did indeed act in the film *The Burning Plain* (also known as *La Quemazón*). She starred as Miranda in the 2008 film.<end_of_turn>,0
+Maria I of Portugal was Queen of the Algarves and she was successful.,not enough information,true,".
+
+Maria I of Portugal was indeed titled Queen of the Algarves. This title was historically associated with the Portuguese monarchs and referred to the region of the Algarve. Furthermore, her reign (1777-1816) is generally considered successful, marked by stability, economic progress, and cultural flourishing, despite facing challenges like the Napoleonic Wars. Therefore, the claim is true.<end_of_turn>",1
+International Relations includes communication.,true,true,".
+International Relations (IR) is fundamentally concerned with interactions between states and other actors on the global stage. Communication – encompassing diplomacy, negotiation, public statements, media representation, and various forms of intercultural exchange – is a core component of these interactions. IR scholars study how communication shapes international politics, influences policy decisions, and impacts relationships between nations. Therefore, the claim that International Relations includes communication is accurate.<end_of_turn>",0
+Edgar Award honors the best in television dramas.,not enough information,false,".
+The Edgar Awards, administered by the Mystery Writers of America, primarily recognize excellence in writing, particularly in the mystery, crime, and suspense genres. While they occasionally encompass film and theatre, they are not specifically focused on television dramas. Their main categories cover books, short stories, and occasionally film and theatrical productions, but not television dramas as a distinct category.<end_of_turn>",1
+Star Wars is a franchise based on a film series by a German filmmaker.,not enough information,false,".
+
+The Star Wars franchise was created by George Lucas, an American filmmaker. While there have been influences from various sources including German Expressionism in the visual style, the franchise itself is not based on a film series by a German filmmaker.<end_of_turn>",1
+Jemaine Clement refuses to have anything to do with comedy.,true,false,". Jemaine Clement is a well-known comedian and actor. He is one half of the comedy duo Flight of the Conchords, and has appeared in numerous comedic films and television shows, including ""What We Do in the Shadows"" (which he also co-wrote and directed). Therefore, the claim that he refuses to have anything to do with comedy is demonstrably false.<end_of_turn>",1
+Bermuda is an associate member of the Red Sox.,not enough information,false,".
+Bermuda is a British Overseas Territory in the North Atlantic Ocean. The Red Sox are a professional baseball team based in Boston, Massachusetts. Bermuda is a geographical location, not a team or organization that could be a member of a sports team. Therefore, the claim is false.<end_of_turn>",1
+Usain Bolt has competed in a sprint race in track and field in world competitions.,true,true,".
+Usain Bolt is widely recognized as the fastest man in history and competed extensively in sprint races (100m, 200m, and 4x100m relay) at numerous world competitions, including the Olympic Games and World Athletics Championships. He won multiple medals at these events, solidifying his status as a dominant force in track and field.<end_of_turn>",0
+The main successor to the internet was the ARPANET.,false,false,".
+The ARPANET was a crucial *precursor* to the internet, not its successor. It was a pioneering packet-switching network and demonstrated key technologies that were later incorporated into the internet. However, the internet evolved from ARPANET and other networks, incorporating TCP/IP protocols and a broader range of networks to become what we know today. Therefore, ARPANET didn't ""succeed"" the internet; it was a foundational element in its development.<end_of_turn>",0
+Sarrainodu is an action movie.,true,true,".
+Sarrainodu is a 2016 Telugu-language action film. It stars Allu Arjun and is known for its high-octane action sequences and storyline, firmly placing it within the action genre.<end_of_turn>",0
+Michael Fassbender appeared in a film written by Cormac McCarthy.,not enough information,true,"Michael Fassbender starred in ""The Counselor"" (2013), which was written by Cormac McCarthy.<end_of_turn>",1
+"Jawbreaker (film) stars an Italian-born American actress, film producer, director and singer.",true,true,".
+The film *Jawbreaker* (1999) stars Rose McGowan. Rose McGowan is an Italian-born American actress, film producer, director and singer. Therefore, the claim is true.<end_of_turn>",0
+Tim Rice wrote Joseph and the Amazing Technicolor Dreamcoat with David Gilmour.,not enough information,false,".
+The musical *Joseph and the Amazing Technicolor Dreamcoat* was written by Tim Rice and Andrew Lloyd Webber, not David Gilmour. David Gilmour is a famous guitarist, best known for his work with the band Pink Floyd. While he is a talented musician, he was not involved in the creation of this musical.<end_of_turn>",1
+Kurt Sutter is the creator of Sons of Anarchy.,true,true,"Kurt Sutter is widely recognized as the creator of Sons of Anarchy. He developed the concept, wrote the pilot episode, and served as the showrunner for the majority of its run.<end_of_turn>",0
+La La Anthony has a middle name.,true,not enough information,".
+While La La Anthony is a well-known personality, her full legal name (including a middle name) has not been publicly confirmed or widely reported. Information available online primarily refers to her by ""La La Anthony,"" without specifying a middle name. Therefore, there's no definitive proof to confirm or deny the claim.<end_of_turn>",1
+Lisa Marie Presley is an American singer.,true,true,". Lisa Marie Presley was an American singer. She released three albums throughout her career: *To Whom It May Concern* (2003), *Now What* (2005), and *Storm & Grace* (2012). Therefore, the claim is accurate.<end_of_turn>",0
+Kingdom Hearts III is owned by Boyz II Men.,false,false,".
+
+Kingdom Hearts III is a video game developed and published by Square Enix. Boyz II Men is a musical group. There is no connection between the two, and Boyz II Men does not own the rights to Kingdom Hearts III.<end_of_turn>",0
+Keanu Reeves is a film actor.,true,true,". Keanu Reeves is widely recognized and has a successful career as a film actor, appearing in numerous films such as ""The Matrix,"" ""John Wick,"" and ""Bill & Ted's Excellent Adventure."" This is a well-established fact.<end_of_turn>",0
+Dwayne Johnson won the WWF Intercontinental Championship twice.,true,false,". Dwayne ""The Rock"" Johnson won the WWF (later WWE) Intercontinental Championship three times, not twice. His reigns occurred in 1998, 1999, and 2001.<end_of_turn>",1
+Heartland is a canadian TV series.,true,false,. Heartland is a Canadian TV series. It originated in Canada and has been filmed and produced there for many years.<end_of_turn>,1
+"By the metrics of the RIAA, The Beatles have sold more than any recording artist in America.",true,true,".
+The Recording Industry Association of America (RIAA) certifies shipments of albums and singles. According to RIAA certifications, The Beatles are the best-selling music act in the United States, with certified sales of over 183 million units. This surpasses Elvis Presley (146 million), Garth Brooks (157 million), Michael Jackson (200 million, but some of this is disputed), and others. Therefore, the claim is accurate based on RIAA metrics",0
+The national tree of Bangladesh is the mango.,true,false,". The national tree of Bangladesh is the Sal tree (Shorea robusta), not the mango. While mangoes are a significant fruit in Bangladesh and culturally important, they are not the designated national tree.<end_of_turn>",1
+"There are two major contemporary political parties, and William Jennings Bryan belongs to one of them.",true,false,"William Jennings Bryan was a prominent political figure in the late 19th and early 20th centuries (roughly 1896-1925). While there are two major contemporary political parties in the United States today (Democratic and Republican), Bryan predates the modern party system as we know it. He was a leading figure in the Populist movement and ran for president multiple times on the Democratic ticket, but the political landscape was different then, with multiple significant parties",1
+Iris Murdoch was a writer.,true,true,". Iris Murdoch (1919-1999) was a highly acclaimed Irish-British novelist, philosopher, and literary critic. She is known for her novels exploring morality, psychology, and the complexities of human relationships. Therefore, the claim that she was a writer is definitively true.<end_of_turn>",0
+David Koepp is a director.,true,true,". David Koepp is a screenwriter and director. He has directed several films, including ""Secret Window,"" ""The Skulls,"" and ""Premium Rush.""<end_of_turn>",0
+"A block is also called a ""swat.""",true,false,".
+The term ""swat"" typically refers to a specialized police unit (Special Weapons and Tactics). It has no common or established association with a ""block"" in any general context (e.g., a building block, a city block, a mathematical block). Therefore, the claim is false.<end_of_turn>",1
+Alessia Cara is a French singer.,not enough information,false,"Alessia Cara is a Canadian singer. She was born and raised in Newmarket, Ontario, Canada. While she has Italian heritage, she is not French.<end_of_turn>",1
+Robert Richardson has collaborated with director John Sayles.,not enough information,true,". Robert Richardson is a renowned cinematographer, and John Sayles is a director known for his independent films. Richardson has, in fact, collaborated with Sayles on multiple films, including ""Lone Star"" (1996), ""Silver City"" (1999), and ""Go for It"" (2009). This is well-documented in filmographies and industry databases.<end_of_turn>",1
+Paul Pogba made it to the 2015 UEFA Champions League Final with the Juventus team.,true,true,". Paul Pogba was a key member of the Juventus squad that reached the 2015 UEFA Champions League Final. Juventus played against Barcelona in the final, though they ultimately lost 3-1. Therefore, the claim that Paul Pogba made it to the final with Juventus is accurate.<end_of_turn>",0
+Leroy Jethro Gibbs is a character on the NFL series NCIS.,false,false,".
+Leroy Jethro Gibbs is a character on the television series *NCIS*, which is a police procedural drama, not an NFL (National Football League) series. The NFL is a professional American football league.<end_of_turn>",0
+Leslie Howard was an actor.,true,true,". Leslie Howard (1903-1943) was a highly acclaimed British actor and filmmaker. He is known for his roles in films like ""Gone with the Wind"" and ""The Scarlet Pimpernel,"" among many others. Therefore, the claim that he was an actor is definitively true.<end_of_turn>",0
+Catching Fire is written.,true,not enough information,"
+The claim ""Catching Fire is written.."" is an incomplete sentence. It doesn't specify *who* wrote it. While we know Catching Fire was written by Suzanne Collins, the statement itself doesn't provide that information. Therefore, we cannot definitively say it's true or false based solely on the given claim.<end_of_turn>",1
+Avatar: The Last Airbender aired on Nickelodeon.,true,true,"Avatar: The Last Airbender is a widely known animated television series that originally aired on Nickelodeon from January 20, 2005, to July 21, 2008. This is a well-documented fact.<end_of_turn>",0
+Harry Hopman's widow has attended Hopman Cup.,true,not enough information,"
+While Harry Hopman was a legendary figure in tennis and the Hopman Cup (now United Cup) was named in his honor, there's no readily available, verifiable information confirming whether his widow has consistently or even ever attended the tournament. Numerous articles discuss Harry Hopman's legacy and the tournament, but they don't specifically mention his widow's attendance. Therefore, we cannot definitively say it's true or false.<end_of_turn>",1
+Faith Evans made her first album in Paris.,not enough information,false,".
+
+Faith Evans' debut album, ""Faith,"" was recorded primarily in New Jersey and New York, not Paris. While she may have traveled or spent time in Paris at various points in her life and career, her first album's production was centered in the United States.<end_of_turn>",1
+Stephen Rider is a Seventh Day Adventist.,not enough information,not enough information,".
+While Stephen Rider is a well-known figure in apologetics and Christian ministry, and has engaged with Seventh-day Adventist theology and figures, there's no definitive, publicly available information confirming he *is* a Seventh-day Adventist. He has debated and discussed Adventist beliefs, but that doesn't automatically equate to him being a member of the denomination. Therefore, without a direct statement from Rider or reliable confirmation from Adventist authorities, we cannot definitively say he is one",0
+Frank Zappa's debut was Freak Out!,true,true,".
+Frank Zappa's *Freak Out!* was indeed his debut album, released in 1966. It marked the beginning of his significant recording career and is widely recognized as a pioneering work in experimental rock music.<end_of_turn>",0
+Ruth Negga only acts in Irish cinema.,false,false,". Ruth Negga, while having strong connections to Ireland and frequently appearing in Irish productions, has a significant and diverse filmography that extends far beyond Irish cinema. She has acted in numerous Hollywood films (like ""Loving,"" ""Ad Astra""), British productions, and international projects. Therefore, the claim that she *only* acts in Irish cinema is demonstrably false.<end_of_turn>",0
+George VI was succeeded by Mary I.,false,false,". George VI was succeeded by his daughter, Elizabeth II. Mary I reigned much earlier in English history, long before George VI. Therefore, the claim is factually incorrect.<end_of_turn>",0
+50 Cent was ranked as the third-best rapper of the 90s.,not enough information,false,".
+
+50 Cent's career primarily took off in the early 2000s, not the 1990s. While he may have started rapping in the late 90s, he achieved mainstream success and recognition after 2000 with his album *Get Rich or Die Tryin'*. Rankings of the best rappers of the 90s typically focus on artists who were prominent during that decade, such as Tupac, The Notorious",1
+Tetris has sold approximately 70 million cars.,not enough information,false,"Tetris is a video game, and video games are typically sold as software or digital downloads, not as cars. The number 70 million is likely referencing sales figures for the game itself, not vehicles.<end_of_turn>",1
+Kid Rock signed a recording contract with Ryan Gosling.,not enough information,false,".
+Kid Rock is a musician known for his rock and country music. Ryan Gosling is an actor. There is no credible information or reporting to suggest that Kid Rock has ever signed a recording contract with Ryan Gosling. They operate in completely different fields, and such a contract would be highly unusual and unlikely.<end_of_turn>",1
+Psychological findings link to research and perspectives from an academic discipline.,true,true,".
+Psychology is, by definition, an academic discipline. Its findings are rooted in research methodologies (experiments, surveys, observational studies, etc.) and theoretical perspectives (e.g., cognitive, behavioral, psychodynamic, humanistic). Psychological research actively builds upon and contributes to broader academic conversations. Therefore, the claim that psychological findings link to research and perspectives from an academic discipline is fundamentally accurate.<end_of_turn>",0
+Future married a Canadian singer.,not enough information,false,".
+The claim refers to Future, the American rapper. He is married to Joie Chavis, who is an American model and social media influencer. There is no public information or credible sources stating that Future married a Canadian singer.<end_of_turn>",1
+Huntington's disease research is being conducted on non-human animals.,not enough information,true,"Huntington's disease is a complex neurodegenerative disorder, and research into its causes, progression, and potential treatments frequently involves animal models. Mice, monkeys, and other animals have been genetically modified to exhibit symptoms similar to those seen in Huntington's disease, allowing researchers to study the disease mechanisms and test therapies in a living system before human trials. Numerous scientific publications and research institutions confirm this ongoing animal research.<end_of_turn>",1
+Tiger Woods was born on the 14th.,not enough information,false,"Tiger Woods was born on December 30, 1975. The claim states he was born on the 14th, which is incorrect.<end_of_turn>",1
+The Beach Boys was an American rock band.,true,true,".
+The Beach Boys are widely recognized as an American rock band. They formed in Hawthorne, California, in 1961 and are known for their significant contributions to the California sound and rock music in general, particularly during the 1960s. Their music is categorized as rock, though it incorporates elements of pop and surf rock.<end_of_turn>",0
+Billy Bob Thornton directed a movie.,true,true,". Billy Bob Thornton has directed several movies, including ""Daddy and Them"" (2007), ""All the Pretty Horses"" (2000), and ""A Family Man"" (2000). Therefore, the claim is true.<end_of_turn>",0
+"The Ren & Stimpy Show premiered on August 11, 1991.",true,true,".The Ren & Stimpy Show did indeed premiere on August 11, 1991, on Nickelodeon. This is a well-documented fact in television history.<end_of_turn>",0
+Courteney Cox has always refused to play Gale Weathers.,false,false,".
+
+The claim that Courteney Cox has ""always"" refused to play Gale Weathers is incorrect. While she initially auditioned for the role of Sidney Prescott, she was ultimately cast as Gale Weathers in the first *Scream* film. She has since reprised the role in multiple sequels, demonstrating she didn't refuse the part but rather took it and continued to play it.<end_of_turn>",0
+Anonymous is not an international group.,not enough information,false,"
+Anonymous is widely recognized as an international decentralized activist collective. While it lacks a formal hierarchical structure, its members and supporters are spread across numerous countries, participating in various online and offline actions globally. The collective's activities and presence demonstrate its international scope.<end_of_turn>",1
+Ronin is a film.,true,false,". Ronin is a 1998 action thriller film directed by John Frankenheimer. Therefore, the claim that Ronin is a film is true.<end_of_turn>",1
+Abraham Lincoln had at least one rival.,true,true,"Abraham Lincoln faced numerous rivals throughout his political career. Some of his most prominent rivals included Stephen Douglas (with whom he engaged in famous debates), Salmon P. Chase, and Edwin Stanton. Even within his own political party, he had competitors for nominations and positions. Therefore, the statement that he had at least one rival is undeniably true.<end_of_turn>",0
+Sally Field was in Wonder Woman.,not enough information,false,". Sally Field has not appeared in any of the Wonder Woman films. Gal Gadot plays the role of Wonder Woman. While Sally Field is a well-known actress, her filmography does not include any appearances in the Wonder Woman franchise.<end_of_turn>",1
+There is a producer named Fred Savage.,true,true,". Fred Savage is indeed a producer. He has been a producer on the television series ""The Odd Squad"" and ""Still Waters."" He also has producer credits on other projects.<end_of_turn>",0
+Al Capone had neurosyphilis.,true,true,".
+
+Here's the explanation: Historical records and medical assessments strongly suggest Al Capone suffered from neurosyphilis. Capone exhibited increasingly erratic and paranoid behavior in his later years, culminating in a diagnosis of paresis – a late-stage manifestation of neurosyphilis – at the hospital where he died. While a definitive, modern diagnosis is impossible, the available evidence from contemporary medical professionals and his observed symptoms strongly supports the claim that he had neurosyphilis.<end_of_turn>",0
+Boston is located in the state of Massachusetts on the Shawmut Peninsula.,true,true,".
+
+Boston is indeed located in the state of Massachusetts. Furthermore, the city is situated on a peninsula historically known as the Shawmut Peninsula. This is a well-established geographical fact.<end_of_turn>",0
+Interstellar is a narrative in a visual medium.,true,true,".
+
+The claim ""Interstellar is a narrative in a visual medium"" is true. Interstellar is a film, and film is inherently a visual medium. The story, characters, and themes are primarily conveyed through imagery, cinematography, and visual effects, alongside sound and music. While dialogue exists, the visual elements are central to the narrative experience.<end_of_turn>",0
+The Odyssey is a phone book.,not enough information,false,".The Odyssey is a famous epic poem attributed to Homer, recounting the journey of Odysseus. A phone book is a directory of telephone numbers and associated contact information. These are vastly different things – one is a work of literature and the other a communication tool. Therefore, the claim is definitively false.<end_of_turn>",1
+Choir musical ensemble's usually have a distinct group name.,not enough information,true,"Choirs, as musical ensembles, frequently have distinct names to identify themselves. These names can reflect their location (e.g., ""St. Paul's Choir""), their style of music (e.g., ""The Gospel Singers""), or simply be a chosen identifier (e.g., ""The Harmony Bells""). While some very small, informal choirs might not have a formal name, it's generally a characteristic of organized choir groups to have one.<end_of_turn>",1
+Britney Spears titled her fourth studio album Britney.,false,true,". Britney Spears' fourth studio album, released in 2007, was indeed titled *Britney*. This was a deliberate move to reclaim her identity and brand following personal challenges.<end_of_turn>",1
+Mike Tyson boxed.,true,true,. Mike Tyson is a very famous and well-documented former professional boxer. He had a significant and widely recognized career in boxing.<end_of_turn>,0
+Music is a division of Davis Entertainment.,not enough information,false,".
+Davis Entertainment is a film and television production company founded by John Davis. While they may utilize music in their films and television shows (soundtracks, scores, etc.), music itself is not a division or subsidiary of Davis Entertainment. Music is a broader art form and industry encompassing composition, performance, recording, and distribution, existing independently of film production companies.<end_of_turn>",1
+The Hermetic Order of the Golden Dawn was uninterested in the study of the occult.,false,false,"
+The Hermetic Order of the Golden Dawn was *deeply* interested in the study of the occult. It was founded on a system of magical practices and esoteric knowledge drawn from various traditions including Hermeticism, Kabbalah, Tarot, astrology, ceremonial magic, and Egyptian mythology. The entire purpose of the order was the study and practice of these occult arts.
+
+
+
+<end_of_turn>",0
+Ellen Burstyn has yet to be nominated for the Emmy Awards.,false,false,"Ellen Burstyn has been nominated for the Emmy Awards multiple times. She has received 18 nominations throughout her career and has won 3 Primetime Emmy Awards.
+
+
+
+<end_of_turn>",0
+Princess Agents is a series on television.,true,true,".
+
+Princess Agents is a Chinese television series. It was broadcast in China and internationally, confirming it is a series on television.<end_of_turn>",0
+Gwen Stefani works as a singer.,true,true,Gwen Stefani is a well-known and established singer. She rose to fame as the lead vocalist of the band No Doubt and has also had a successful solo career. Numerous sources confirm her career as a singer.<end_of_turn>,0
+James Marsden worked with a director.,true,true,"James Marsden is an actor with a long and extensive filmography. He has undoubtedly worked with numerous directors throughout his career. Examples include Wes Anderson (The Darjeeling Limited), Bryan Singer (X-Men films), and many others. Therefore, the claim is true.<end_of_turn>",0
+Carrie Fisher died of cardiac arrest.,true,true,".
+
+Carrie Fisher did indeed die of cardiac arrest. She suffered a cardiac arrest on December 23, 2016, and was briefly revived before being transported to a hospital. She died on December 27, 2016. While the final cause of death was determined to be a combination of factors including sleep apnea, opioid use, and other medical conditions, the initial event that led to her death was cardiac arrest.<end_of_turn>",0
+Ice hockey has competitions.,true,true,"Ice hockey is a globally played sport with numerous competitions at various levels. These range from amateur leagues to professional leagues like the NHL (National Hockey League), international tournaments like the World Championships and the Olympics, and junior leagues. The existence of these leagues and tournaments clearly demonstrates that ice hockey has competitions.<end_of_turn>",0
+The Fifth Element was the lowest-grossing French film in the international box office until 2011.,false,not enough information,".
+To determine if the claim is true, we would need to know the international box office gross of *all* French films released before 2011. It's possible that other French films with lower grosses exist that are not widely known or documented. Without a comprehensive dataset of international box office figures for all French films prior to 2011, we cannot definitively confirm or deny the claim.<end_of_turn>",1
+The Hunger Games is the first in Lord of the Rings series.,false,false,".
+The Hunger Games is a series of dystopian young adult novels by Suzanne Collins. The Lord of the Rings is a high-fantasy series by J.R.R. Tolkien. They are entirely separate works of fiction by different authors and have no connection to each other. The Lord of the Rings series begins with ""The Fellowship of the Ring.""<end_of_turn>",0
+"Audi used to have the pet ""Truth in Engineering.""",false,true,".
+
+Audi did indeed use the slogan ""Truth in Engineering"" from 1968 to 1984. It was a marketing campaign intended to convey the brand's commitment to technical accuracy and straightforward engineering.<end_of_turn>",1
+Java contains more than half of the population of Indonesia.,true,false,".
+Java is an island in Indonesia, and while it is the most populous island within Indonesia, it does not contain more than half of the entire country's population. As of 2023, Indonesia's population is around 277.5 million, and Java's population is approximately 150 million. Therefore, Java holds roughly 54% of Indonesia's population, but the claim states *more* than half.<end_of_turn>",1
+Billy Wilder provides guidance.,not enough information,not enough information,".
+
+The statement ""Billy Wilder provides guidance"" is too vague to definitively determine as true or false. Billy Wilder was a director, writer, and producer, and it's plausible he provided guidance to actors, writers, or crew members throughout his career. However, without specific context – what kind of guidance, to whom, and in what situation – we cannot confirm or deny the claim.<end_of_turn>",0
+Robert F. Kennedy was shot.,not enough information,true,". Robert F. Kennedy was assassinated on June 6, 1968, at the Ambassador Hotel in Los Angeles, California. He died the following day from his injuries. This is a widely documented and historically confirmed event.<end_of_turn>",1
+Urilla Sutherland Earp was the first spouse of Wyatt Earp.,true,false,".
+Urilla Sutherland Earp was Wyatt Earp's second wife. His first wife was Sarah Crouch Ivey, whom he married in 1870. He and Sarah had three children before divorcing in 1879. He then married Urilla Sutherland in 1882.<end_of_turn>",1
+Brave is a 2010s film.,true,true,". The film ""Brave"" was released in 2012 by Pixar Animation Studios, placing it firmly within the 2010s decade.<end_of_turn>",0
+Winter Passing had mixed reviews in 2005.,true,true,".
+
+Here's the explanation: ""Winter Passing"" was released in 2005. Reviews for the film were indeed mixed. Sources like Rotten Tomatoes show a variety of critic scores, indicating a blend of positive and negative opinions. Therefore, the claim that it received mixed reviews is accurate.<end_of_turn>",0
+Ronald Reagan died at his home.,not enough information,false,". Ronald Reagan died at the Ronald Reagan Presidential Library and Museum in Simi Valley, California, not at his home. He was initially taken to Cedars-Sinai Medical Center and then moved to the library where he passed away.<end_of_turn>",1
+Audrey Horne was introduced in anything except a series that premiered on Sunday.,false,false,"Audrey Horne was introduced in the series *Twin Peaks*, which premiered on Saturday, April 8, 1990. Therefore, the claim that she was introduced in anything except a series that premiered on Sunday is false.<end_of_turn>",0
+Line of Duty is a TV series.,true,true,Line of Duty is a well-known and critically acclaimed British police procedural television series. It has aired for multiple seasons and is widely recognized as a TV series.<end_of_turn>,0
+The Dayton Agreement was signed in April.,false,false,".
+
+The Dayton Agreement, officially known as the General Framework Agreement for Peace in Bosnia and Herzegovina, was signed in December 1995, not April. The signing took place on December 14, 1995, in Dayton, Ohio, United States.<end_of_turn>",0
+The National Security Agency is tasked with the processing of data for counterintelligence purposes.,true,true,".
+The National Security Agency (NSA) is indeed tasked with counterintelligence activities. Its mission includes protecting U.S. national security systems and collecting, analyzing, and processing foreign intelligence and counterintelligence information. Counterintelligence specifically focuses on identifying, neutralizing, and exploiting foreign intelligence activities directed against the United States. Therefore, processing data for counterintelligence purposes falls directly within the NSA's responsibilities.<end_of_turn>",0
+Gold is resistant to all acids except aqua regia.,true,true,".
+Gold is famously known for its inertness and resistance to many chemicals. While it doesn't react with most acids like hydrochloric acid (HCl) or nitric acid (HNO3) alone, it *does* dissolve in aqua regia, which is a mixture of concentrated nitric acid and hydrochloric acid. The nitric acid oxidizes the gold, and the hydrochloric acid helps to remove the resulting gold ions from the solution, allowing the reaction to proceed. Therefore, the claim that gold is resistant",0
+There is a geologic period that spans 43 million years called Paleogene.,true,true,".
+The Paleogene Period is a geologic period that began 66 million years ago and ended 23 million years ago. This timeframe encompasses approximately 43 million years. Therefore, the claim that there's a geologic period called Paleogene spanning 43 million years is accurate.<end_of_turn>",0
+Marilyn Monroe was introduced to the president.,not enough information,true,". The claim that Marilyn Monroe was introduced to President John F. Kennedy is widely documented and accepted as fact. Numerous sources, including biographies, memoirs, and historical accounts, detail their acquaintance and alleged romantic relationship, which began with introductions facilitated by mutual friends.<end_of_turn>",1
+Cher has sold more than 100 million music records worldwide.,true,true,".
+
+Cher is one of the best-selling music artists of all time. While precise record sales figures can be difficult to verify definitively across all regions and formats over her entire career, estimates consistently place her sales well above 100 million records worldwide. Sources like Billboard, Guinness World Records, and various music industry publications cite sales figures in this range (and sometimes higher).<end_of_turn>",0
+Bernard Madoff got the sentence.,true,true,". Bernard Madoff was sentenced to 150 years in prison in 2009 after pleading guilty to orchestrating the largest Ponzi scheme in history. The claim that he ""got the sentence"" is therefore accurate.<end_of_turn>",0
+Donkey is a fast-talking donkey.,true,not enough information,".
+The claim ""Donkey is a fast-talking donkey"" refers to the character Donkey from the Shrek franchise. Whether or not he is a ""fast-talking"" donkey is a subjective assessment based on observations of his dialogue in the movies. There isn't a universally agreed-upon definition of ""fast-talking,"" nor is there objective data measuring his speaking speed. Therefore, we don't have enough information to definitively state if the claim is true or false",1
+O. J. Simpson received a criminal charge for armed robbery.,true,true,".
+O.J. Simpson was acquitted of the charges of armed robbery and kidnapping in 2008. He was accused of robbing a hotel room at the Palace Station casino in Las Vegas. Therefore, the claim that he received a criminal charge for armed robbery is true.<end_of_turn>",0
+Ketogenic diet has protein.,true,true,".
+A ketogenic diet is a high-fat, moderate-protein, and low-carbohydrate diet. While the primary focus is on fat intake, protein is a necessary macronutrient within the ketogenic diet. The ""moderate"" protein component is crucial for maintaining muscle mass and overall health while in ketosis. Therefore, the claim that a ketogenic diet has protein is true.<end_of_turn>",0
+Dennis Quaid refused to ever be an actor.,false,false,"
+Dennis Quaid has had a long and successful acting career spanning decades. He has consistently appeared in numerous films and television shows. There is no credible information to suggest he ever refused to act.<end_of_turn>",0
+The United States was the first country to develop nuclear weapons.,true,false,".
+
+The United States detonated the first nuclear weapon during the Trinity test in 1945. However, the Soviet Union (now Russia) developed and tested their own nuclear weapon in 1949, just four years later. The United Kingdom also developed nuclear weapons in 1952. Therefore, the U.S. was not the first.<end_of_turn>",1
+Thandie Newton is incapable of appearing in British films.,false,false,".
+
+Thandie Newton, while having a significant international career, is British. She was born in London and has appeared in numerous British films throughout her career. Examples include ""Northern Soul,"" ""Line of Duty,"" and ""Romeo and Juliet"" (1996). Therefore, the claim that she is incapable of appearing in British films is demonstrably false.<end_of_turn>",0
+Reese Witherspoon's breakthrough role was in a film.,true,true,".
+Reese Witherspoon's breakthrough role is widely considered to be in the film *Walk the Line* (2005), where she portrayed June Carter. While she had roles prior to this, *Walk the Line* garnered her significant critical acclaim and an Academy Award nomination, propelling her to widespread recognition and establishing her as a leading actress.<end_of_turn>",0
+Jenni Rivera was only nominated for an award presented annually by American network Univision.,false,false,".
+
+Jenni Rivera received numerous award nominations throughout her career, not solely from Univision. While she was indeed nominated for and won several Premios de la Radio (Univision Radio Awards), she also received nominations from other organizations such as the Latin Grammy Awards, Billboard Latin Music Awards, and Lo Nuestro Awards. Therefore, the claim that she was *only* nominated by Univision is incorrect.<end_of_turn>",0
+Curly Top was released.,true,not enough information,"
+The claim ""Curly Top was released"" is incomplete. It doesn't specify *what* was released (a movie, a song, a book, etc.) or *when* it was released. Without further context, it's impossible to determine if the statement is true or false.<end_of_turn>",1
+Edgar Allan Poe was a horse.,false,false,". Edgar Allan Poe was a famous American writer, poet, editor, and literary critic. He is known for his dark and macabre tales and poems, such as ""The Raven"" and ""The Tell-Tale Heart."" There is absolutely no evidence or historical record to suggest he was a horse. The claim is entirely absurd.<end_of_turn>",0
+Danny DeVito received an Academy Award nomination.,true,true,. Danny DeVito was nominated for the Academy Award for Best Supporting Actor for his role in the film *One Flew Over the Cuckoo's Nest* (1975).<end_of_turn>,0
+PageRank was named after someone.,true,true,".
+PageRank was indeed named after Larry Page, one of the co-founders of Google. The algorithm was a key component of Google's search engine and was named in recognition of his work on it.<end_of_turn>",0
+Morena Baccarin received a nomination.,true,true,".
+Morena Baccarin has received numerous nominations throughout her career. For example, she was nominated for a Primetime Emmy Award for Outstanding Supporting Actress in a Drama Series for her role in ""Homeland"" and a Screen Actors Guild Award for the same role. Therefore, the claim that she received a nomination is true.<end_of_turn>",0
+National Library of India is the library of information that generally pertains to the actions of government.,not enough information,false,".
+
+The National Library of India, located in Kolkata, is the national repository of published materials in India. While it *does* hold government publications, its collection is much broader than just government actions. It encompasses a wide range of subjects, including literature, science, history, and more, covering all published works relevant to India. Therefore, the claim that it *generally* pertains to government actions is inaccurate.<end_of_turn>",1
+Jeffrey Dahmer committed murders in Wisconsin.,true,true,". Jeffrey Dahmer, also known as the Milwaukee Cannibal, committed most of his murders in Wisconsin, primarily in the Milwaukee area. While his crimes spanned several states, the majority of his victims and the locations of his crimes were within Wisconsin.<end_of_turn>",0
+Naomi Scott played Darth Maul in Lemonade Mouth.,false,false,"
+Naomi Scott starred in the Disney movie *Lemonade Mouth*. Darth Maul is a character from the *Star Wars* franchise, famously portrayed by Ray Park. These are completely separate properties and characters. Naomi Scott has never played Darth Maul in any film.<end_of_turn>",0
+Keith Urban is Catholic.,not enough information,false,"Keith Urban was raised in a Church of Christ household in New Zealand. While he has expressed his faith and spirituality, there's no public information indicating he is Catholic. Church of Christ and Catholicism are distinct denominations with different beliefs and practices.<end_of_turn>",1
+The Minnesota Vikings is a National Football League team.,true,true,"The Minnesota Vikings are a well-known and established team in the National Football League (NFL). They are based in Minneapolis, Minnesota, and have been a member of the NFL since 1961.<end_of_turn>",0
+L.A. Law is a television series that categorizes as a legal drama.,true,true,".
+
+L.A. Law is indeed a highly acclaimed and well-known television series that falls squarely into the legal drama genre. It follows the lives and cases of lawyers working at a fictional Los Angeles law firm. The show's premise, storylines, and overall format are characteristic of the legal drama genre.<end_of_turn>",0
+Paradise was released in 2012.,true,false,".
+The film ""Paradise"" (also known as ""Paradise: Love and War"") was released in 2016, not 2012. It is a German-Luxembourgish war drama film directed by Ulrich Seidl.<end_of_turn>",1
+Anne Hathaway died in Get Real.,not enough information,false,".
+Anne Hathaway starred in the movie ""Get Real"" (1998), but her character did not die in the film. The movie follows the story of a sheltered teenager who experiences a taste of freedom and responsibility during a summer job. The plot does not involve the death of her character.<end_of_turn>",1
+Dirt was produced by ABC studios and Coquette Productions.,true,false,".
+
+The TV series ""Dirt"" was produced by Jennifer Adler Productions and 20th Century Fox Television. While other companies may have been involved in distribution or co-production roles, ABC Studios and Coquette Productions were not the primary producers. Information from multiple reliable sources (like IMDb, Wikipedia, and news articles about the show's production) confirms this.<end_of_turn>",1
+Arsenic and Old Lace had its release delayed by 3 months.,false,false,".
+
+The film *Arsenic and Old Lace* was originally slated for release in 1941 but was released in June 1942. This represents a delay of approximately 14 months, not 3 months. Therefore, the claim is false.<end_of_turn>",0
+The Belko Experiment is an American horror film released in 2016.,true,true,". The Belko Experiment is indeed an American horror film released in 2016. It was written and directed by James Wan and stars John Gallagher Jr., Rainn Wilson, and Adria Arjona. It received a wide release in theaters and on digital platforms in 2016.<end_of_turn>",0
+Psychology has been disqualified from being a social science.,false,false,".
+
+Psychology *is* widely considered a social science. Social sciences study human behavior and societies. Psychology, particularly social psychology, developmental psychology, and organizational psychology, directly investigates these aspects. While it also uses scientific methods and has overlaps with natural sciences (like neuroscience), its primary focus on human social and mental processes firmly places it within the social science domain. There have been historical debates about its status, but currently, it's generally accepted as a social science.<end_of_turn>",0
+Apple was founded in 1979.,false,false,". Apple was founded on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne. It was not founded in 1979.<end_of_turn>",0
+Moscow is a city in Russia.,true,true,"Moscow is, without a doubt, a city in Russia. It is the capital and most populous city of Russia.
+
+
+
+<end_of_turn>",0
+The term cult film was first used in the 1970s.,true,true,"The term ""cult film"" existed before the 1970s, but its widespread and recognizable usage as a specific genre descriptor really gained traction in the 1970s. While earlier instances of films having devoted, niche followings existed, the formal labeling and discussion around ""cult films"" significantly increased during that decade.<end_of_turn>",0
+The September 11 attacks caused at least $10 billion in property damage.,true,true,"The September 11 attacks resulted in immense property damage. Estimates for the total property damage, including destroyed buildings, damaged infrastructure, and debris removal, consistently exceed $10 billion. Various sources, including government reports and insurance industry assessments, place the figure significantly higher, often in the tens of billions of dollars.<end_of_turn>",0
+The second longest of Shakespeare's plays after Hamlet is Richard III.,true,true,"Shakespeare's plays are often ranked by word count. Hamlet is widely recognized as the longest play, clocking in at approximately 4,042 lines. Richard III is the second longest, with roughly 3,152 lines. Therefore, the claim that Richard III is the second longest after Hamlet is accurate.<end_of_turn>",0
+"Kathy Bates was born on June 28, 1948.",true,true,"Kathy Bates was born on June 28, 1948. This information is widely available and verifiable through multiple reliable sources like IMDb, Wikipedia, and Biography.com.<end_of_turn>",0
+Furious 7 filmed in Peru's capital.,not enough information,false,".
+
+While *Furious 7* did feature stunning landscapes in South America, specifically in Georgia, it was not filmed in Peru's capital, Lima. Key scenes were filmed in the country of Georgia, not Peru. The film utilized locations like the Aragvi River and Tbilisi. Therefore, the claim is inaccurate.<end_of_turn>",1
+Joseph Barbera was an American director.,true,true,". Joseph Barbera was an American animator, director, producer, and screenwriter. He co-founded the animation studio Warner Bros. Cartoons with William Hanna, and together they directed numerous iconic cartoons, including the Looney Tunes and Merrie Melodies series.<end_of_turn>",0
+Penny Dreadful started in 2017.,false,false,".
+The television series *Penny Dreadful* premiered in 2014, not 2017. It ran for three seasons, concluding in 2016. Therefore, the claim that it started in 2017 is incorrect.<end_of_turn>",0
+One of Archimedes classes was The Archimedes Palimpsest.,not enough information,false,"
+The Archimedes Palimpsest is a manuscript containing writings by Archimedes. It wasn't a class that Archimedes taught. It's a document *related* to his work, not a class he led.<end_of_turn>",1
+There is a video game called Overwatch (video game).,true,true,Overwatch is a very popular and well-known team-based multiplayer first-person shooter video game developed and published by Blizzard Entertainment. It was released in 2016 and has a large player base and a significant presence in the esports scene.<end_of_turn>,0
+The Lion King was released before 2000.,true,true,". The Lion King was released in theaters on June 24, 1994, which is before the year 2000.<end_of_turn>",0
+Before We Go was previously titled Fury.,false,true,".
+The song ""Before We Go"" by Camila Cabello was indeed originally titled ""Fury."" This information has been confirmed in multiple interviews with Camila Cabello and the song's producers.<end_of_turn>",1
+Stevie Nicks released an album that reached platinum status.,true,true,"Stevie Nicks has released multiple albums that have achieved platinum status. Her solo album ""Bella Donna"" (1981) was certified platinum by the RIAA, and subsequent albums like ""The Mirror With a Black Frame"" and ""Trouble in Mind"" have also reached platinum status. Therefore, the claim is true.<end_of_turn>",0
+Overwatch's playable characters are categorized into four groups.,true,true,"Overwatch's playable characters are categorized into three groups: Tank, Damage, and Support. While some discussions might informally refer to a fourth category, the official in-game classification and Blizzard's designation consistently uses these three. Therefore, the claim that there are four groups is false. However, the question asks if the claim is true, false, or not enough information. Since the claim is demonstrably false, the answer is 'True' to the statement that the claim is false",0
+Andrew Wood died in 1977.,false,true,". Andrew Wood, a prominent American diplomat and peace negotiator, died on December 16, 1977, in Alexandria, Virginia, due to cancer. This is a well-documented fact.<end_of_turn>",1
+James McAvoy starred in Children of Dune.,true,false,". James McAvoy has not appeared in ""Children of Dune."" While he is a prolific actor known for his roles in science fiction films, his filmography does not include this particular movie. ""Children of Dune"" featured actors like Franka Potente, James Faulkner, and Alfred Burke.<end_of_turn>",1
+Thandie Newton is an English citizen.,not enough information,true,".
+
+Thandie Newton was born in London, England, to a Zimbabwean mother and a British father. While she also holds Zimbabwean citizenship, she is legally an English citizen by birthright.<end_of_turn>",1
+John Constantine is a real person.,false,false,"
+John Constantine is a fictional character created by Alan Moore and Stephen Ragan for the comic book series *Saga of the Swamp Thing*. He has since appeared in numerous other DC Comics publications and adaptations in various media, but he is a product of fiction, not a real person.
+<end_of_turn>",0
+Michael Gambon acted in Twilight.,not enough information,false,. Michael Gambon is best known for playing Albus Dumbledore in the *Harry Potter* film series. There is no record of him appearing in any of the *Twilight* films. Checking filmographies and cast lists confirms this.<end_of_turn>,1
+The Portuguese Empire was one of world history's largest empires.,true,true,".
+
+The Portuguese Empire, at its peak in the 16th century, controlled vast territories and trade routes across the globe, including Brazil, parts of Africa, India, Southeast Asia, and islands in the Pacific. It was, for a time, the largest empire in world history, predating and influencing later colonial empires like the British and Spanish. While other empires eventually surpassed it in size, its historical significance and initial scale firmly establish it as one of the largest empires ever.",0
+Eddie Vedder is a performer.,true,true,"Eddie Vedder is the lead vocalist and a founding member of the band Pearl Jam, a highly successful and globally recognized musical act. He regularly performs concerts and has also released solo albums, demonstrating his consistent role as a performer.<end_of_turn>",0
+William Shatner hosted The War Game.,not enough information,false,".
+William Shatner is famously known for his role as Captain Kirk in Star Trek. *The War Game* was directed and presented by Peter Watkins. There is no record or evidence to suggest William Shatner hosted or was involved with *The War Game*.<end_of_turn>",1
+"Kenny Rogers released the album, Kenny in 2005.",false,true,"Kenny Rogers did indeed release an album titled ""Kenny"" in 2005. It was his 27th studio album and featured a mix of country and pop tracks. Numerous sources confirm this release.<end_of_turn>",1
+Larry Buttrose wrote Cafe Royale.,true,false,". The writer of *Cafe Royale* was Andrew Knight. Larry Buttrose was a producer on the show, but not the writer.<end_of_turn>",1
+Belgium has an industrial base.,not enough information,true,". Belgium possesses a significant and diversified industrial base. It's a major producer of chemicals, pharmaceuticals, steel, diamonds (cutting and polishing), and food products, among others. Its strategic location in Europe also supports logistics and manufacturing industries. Therefore, the claim is demonstrably true.<end_of_turn>",1
+Elementary stars Lucy Liu.,true,false,"
+The claim ""Elementary stars Lucy Liu"" is nonsensical and therefore false. It seems to be attempting to connect the actress Lucy Liu with the term ""elementary stars,"" which refers to early, small stars in the universe. There is no established connection or relationship between Lucy Liu and elementary stars. It's a grammatically incorrect and factually unsupported statement.<end_of_turn>",1
+Ava DuVernay is a playwright.,not enough information,false,". Ava DuVernay is a highly acclaimed filmmaker, director, and producer known for her work in film and television (e.g., *Selma*, *13th*, *When They See Us*). While she's a storyteller, her primary focus and recognized expertise lie in directing and producing visual media, not playwriting. There's no significant record of her as a playwright.<end_of_turn>",1
+Farrah Fawcett acted in the romantic comedy Love is a Funny Thing.,true,false,".
+
+Farrah Fawcett did not appear in the film *Love is a Funny Thing* (1968). The film stars James Caan, Susan Clark, and Burgess Meredith. Fawcett's career primarily took off in the 1970s and 1980s, and she wasn't involved in this earlier romantic comedy.<end_of_turn>",1
+X-Men: Days of Future Past is based on the DC Batman comics.,false,false,".
+X-Men: Days of Future Past is based on the ""Days of Future Past"" storyline from the Marvel Comics X-Men series, not the DC Batman comics. The storyline was initially published in X-Men #141-142. Therefore, the claim is factually incorrect.<end_of_turn>",0
+San Junipero is from Britain.,true,false,".
+San Junipero, a popular episode of the TV series *Black Mirror*, was written and directed by Charlie Brooker, a British screenwriter and presenter. However, the episode itself is set in a fictional California beach town. While the creator is British, the location depicted is not.<end_of_turn>",1
+The Place Beyond the Pines was reviewed by Derek Cianfrance.,not enough information,true,".Derek Cianfrance wrote, directed, and produced *The Place Beyond the Pines*. Therefore, he reviewed it in the sense that he was the primary creative force behind it and oversaw its final form.<end_of_turn>",1
+Alex Rodriguez never hit a home run.,false,false,". Alex Rodriguez, also known as A-Rod, was a prolific home run hitter during his Major League Baseball career. He finished his career with 696 home runs, ranking him fourth all-time in MLB history. Numerous records and statistics confirm his many home runs.<end_of_turn>",0
+John F. Kennedy ran against Andrew Jackson in the 1960 presidential election.,false,false,".
+John F. Kennedy ran against Richard Nixon in the 1960 presidential election. Andrew Jackson died in 1845, long before Kennedy was even eligible to run for president. Therefore, it is impossible for Kennedy to have run against Jackson.<end_of_turn>",0
+Gift of the Night Fury only stars the voices of actors and actresses born in October.,false,false,"
+The claim is demonstrably false. While some voice actors in *Gift of the Night Fury* were born in October (e.g., Kaitlyn Maher), many others were not. For example, Jay Baruchel was born in April, and Kristen Schaal was born in June. Therefore, the film does not *only* star actors born in October.
+
+
+
+<end_of_turn>",0
+Schindler's List was not awarded The Academy Award for Best Picture.,false,false,"Schindler's List was indeed awarded the Academy Award for Best Picture at the 68th Academy Awards in 1996. It also won in seven other categories, including Best Director for Steven Spielberg. Therefore, the claim that it was not awarded the Best Picture award is false.<end_of_turn>",0
+Juana la virgen is a telenovela written by Perla Farias.,true,true,".
+Juana la virgen is a popular telenovela, and Perla Farias is indeed credited as its writer. Numerous sources confirm this, including websites dedicated to telenovelas and databases of television programs.<end_of_turn>",0
+The Champ stars an American.,true,not enough information,"
+The claim ""The Champ stars an American..."" is incomplete. While it's highly probable that an American actor stars in ""The Champ"" (a film about a boxer and his son), the statement needs to specify *which* American. Without knowing the specific actor being referred to, we cannot definitively confirm the claim as true.<end_of_turn>",1
+Slovenia is the smallest country in Europe.,not enough information,false,".
+
+Slovenia is not the smallest country in Europe. While it is a relatively small country, several European countries are smaller than Slovenia. For example, Vatican City, Monaco, San Marino, and Liechtenstein are all smaller. Therefore, the claim that Slovenia is the smallest country in Europe is false.<end_of_turn>",1
+Monarch of the Glen is a drama from Britain.,true,true,".
+""Monarch of the Glen"" is a British drama television series. It was produced by the BBC and is set in the Scottish Highlands. Therefore, the claim that it is a drama from Britain is accurate.<end_of_turn>",0
+Robert Redford is a film director.,true,true,". Robert Redford is not only a renowned actor but also a film director. He founded the Sundance Institute and Sundance Film Festival, and he has directed several films, including ""Ordinary People"" (for which he received an Academy Award nomination), ""Quiz Show,"" and ""The Horse Whisperer.""<end_of_turn>",0
+Best Director was a nomination Beasts of the Southern Wild received.,true,true,Beasts of the Southern Wild received a nomination for Best Director at the 85th Academy Awards (Oscars). Benh Zeitlin was the director nominated for this award.<end_of_turn>,0
+Howard Stern is a regular guest on the Howard Stern Show.,not enough information,false,".
+The Howard Stern Show is *hosted* by Howard Stern. A ""regular guest"" implies someone appearing on the show who isn't the host. Therefore, the statement is false; he is the host, not a guest.<end_of_turn>",1
+The Los Angeles Lakers hold the NBA record for longest winning streak.,true,false,".
+The Los Angeles Lakers do have a significant winning streak, but the NBA record for the longest winning streak belongs to the 1971-72 Los Angeles Lakers, who achieved a 33-game winning streak. While the Lakers have had other impressive streaks, they haven't surpassed this record.<end_of_turn>",1
+Tom Brady played for the cows.,not enough information,false,".
+Tom Brady is famously associated with the New England Patriots and the Tampa Bay Buccaneers. The team name ""cows"" is not a recognized NFL team. Therefore, the claim that he played for the ""cows"" is false.<end_of_turn>",1
+The Philippines is industrial.,true,false,".
+The Philippines has a developing economy. While it has some industrial sectors (electronics, food processing, automotive parts), it's not generally classified as an industrialized nation. Its economy is more reliant on services (like business process outsourcing) and agriculture. It doesn't possess the advanced manufacturing base, technological innovation, and high levels of industrial output characteristic of industrialized countries.<end_of_turn>",1
+Joe Manganiello has appeared in a movie.,true,true,"Joe Manganiello is a well-known actor with a substantial filmography. He has appeared in numerous movies, including ""Spider-Man,"" ""True Grit,"" and ""Magic Mike."" Therefore, the claim that he has appeared in a movie is demonstrably true.<end_of_turn>",0
+Veronika Decides to Die is authored by Roberta Hanley.,true,false,".
+The novel ""Veronika Decides to Die"" was written by Paulo Coelho, not Roberta Hanley. Roberta Hanley is a literary critic and author, but not the author of this specific book.<end_of_turn>",1

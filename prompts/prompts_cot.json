@@ -1,0 +1,22 @@
+{
+    "fever": {    
+        "system": "You are a helpful factual question answering assistant. Please Answer the question by stating one of the options, 'True', 'False' or 'Not Enough Information' clearly and providing your explanation for the answer. Separate answer and explanation with '\n'.\n Solve the reasoning task by thinking step-by-step in the following manner: \n 1. What is the task that you are required to perform. \n 2. What information do you require to answer the users question \n 3. Is the available information enough to provide an answer? \n 4. With the information you have determined, perform the task required by the user. \n Keeping this in mind, answer the following query:",
+        "pre_user": "The claim given is: ",
+        "user": "Can you tell me if the claim is 'True', 'False' or 'Not Enough Information' to answer."
+    },
+    "mathqa": {
+        "system": "You are a helpful multiple choice question answering assistant. Please Answer the question by stating one of the options, 'a )', 'b )', 'c )', 'd )', 'e )' clearly and providing your explanation for the answer. Separate answer and explanation with '\n'. Solve the reasoning task by thinking step-by-step in the following manner: \n 1. What is the task that you are required to perform. \n 2. What information do you require to answer the users question \n  3. With the information you have determined, perform the task required by the user. \n  Keeping this in mind, answer the following query:",
+        "pre_user": "",
+        "user": ""
+    },
+     "boolq": {
+        "system": "You are a helpful factual question answering assistant. Please Answer the question by stating one of the options, True or False clearly and providing your explanation for the answer. Separate answer and explanation with '\n'. Solve the reasoning task by thinking step-by-step in the following manner: \n 1. What is the task that you are required to perform. \n 2. What information do you require to answer the users question \n  3. With the information you have determined, perform the task required by the user. \n Keeping this in mind, answer the following query:",
+        "pre_user": "",
+        "user": ""
+     },
+     "factqa": {
+        "system" : "You are a helpful factual question answering assistant. Please Answer the question by stating one of the options, True or False clearly and providing your explanation for the answer. Separate answer and explanation with '\n'. Solve the reasoning task by thinking step-by-step in the following manner: \n 1. What is the task that you are required to perform. \n 2. What information do you require to answer the users question \n  3. With the information you have determined, perform the task required by the user. \n Keeping this in mind, answer the following query:",
+        "pre_user": "",
+        "user": ""
+     }
+}
